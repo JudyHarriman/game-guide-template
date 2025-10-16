@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "게임 공략",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "게임 다운로드",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "블로그",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName: 컬러 퍼즐 레벨 가이드",
+    "highlight_text": "GameName",
+    "description": "GameName의 모든 도전을 마스터하세요! 상세한 공략, 전문가 팁, 승리 전략을 한 곳에 모았습니다. 심층 비디오 가이드, 초고속 검색 기능으로 즉시 해답을 찾고, 지금 게임을 다운로드하여 전략 퍼즐 모험을 시작하세요!",
+    "announcement": {
+      "label": "핫",
+      "title": "🎉  GameName 완벽 공략 가이드",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 상세 가이드와 비디오 공략으로 모든 레벨을 정복하세요.",
+    "buttons": [
+      {
+        "title": "공략 시작하기",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "레벨 번호를 입력하세요...",
+      "button": "해당 레벨로 이동",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "GameName란?",
+    "label": "소개",
+    "description": "GameName는 가구 모양의 블록을 드래그 앤 드롭하여 색상을 스틱 피규어 패턴과 맞추는 중독성 강한 전략 퍼즐 게임입니다. 저희의 종합 가이드는 모든 퍼즐을 마스터하고 최고 점수를 달성할 수 있도록 도와줍니다.",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "완벽한 레벨 데이터베이스",
+        "description": "초보 퍼즐부터 고수 도전까지 모든 레벨의 단계별 공략 제공.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "비디오 공략",
+        "description": "각 퍼즐을 최적의 전략으로 푸는 방법을 시각적으로 안내.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "빠른 검색 기능",
+        "description": "강력한 검색 기능으로 원하는 레벨 가이드를 즉시 찾으세요.",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "GameName 가이드를 선택해야 하는 이유",
+    "label": "장점",
+    "description": "퍼즐 마니아가 직접 설계한 가장 완벽하고 유용한 GameName 공략 플랫폼을 경험하세요.",
+    "items": [
+      {
+        "title": "상세 전략",
+        "description": "모든 가이드에 단계별 설명, 팁, 최적 전략이 포함되어 효율적으로 클리어할 수 있습니다.",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "비디오 튜토리얼",
+        "description": "전문가의 플레이 영상을 통해 퍼즐을 완벽하게 푸는 방법을 확인하세요.",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "빠른 검색",
+        "description": "강력한 검색과 체계적인 네비게이션으로 원하는 레벨 가이드를 즉시 찾으세요.",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "GameName 가이드의 주요 특징",
+    "description": "GameName를 마스터하고 퍼즐 전문가가 되기 위한 모든 것.",
+    "items": [
+      {
+        "title": "완벽한 레벨 공략",
+        "description": "모든 레벨의 목표, 전략, 팁을 포함한 단계별 가이드.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "비디오 튜토리얼",
+        "description": "전문가의 플레이와 해설, 팁이 담긴 시각적 공략.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "빠른 검색 기능",
+        "description": "강력한 검색과 체계적 네비게이션으로 원하는 레벨 가이드를 즉시 찾으세요.",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "전략 팁",
+        "description": "고급 전략, 타이밍 기술, 최적화 팁으로 더 높은 점수를 노리세요.",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "게임 다운로드 링크",
+        "description": "공식 앱스토어에서 GameName를 바로 다운로드할 수 있는 링크 제공.",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "커뮤니티 업데이트",
+        "description": "게임이 확장될 때마다 새로운 레벨 가이드가 정기적으로 추가됩니다.",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "통계",
+    "title": "유저들이 사랑하는 GameName 가이드",
+    "description": "포괄적인 정보와 유용한 전략으로 인정받았습니다.",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "활성 사용자",
+        "label": "50K+",
+        "description": "플레이어"
+      },
+      {
+        "title": "레벨 가이드",
+        "label": "500+",
+        "description": "공략"
+      },
+      {
+        "title": "비디오 튜토리얼",
+        "label": "200+",
+        "description": "영상"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "자주 묻는 질문",
+    "title": "GameName 가이드에 대한 자주 묻는 질문",
+    "description": "추가 질문이 있으신가요? 지원 채널을 통해 문의해 주세요.",
+    "items": [
+      {
+        "title": "GameName가 정확히 무엇이며, 가이드는 어떻게 도움이 되나요?",
+        "description": "GameName는 가구 모양의 블록을 드래그 앤 드롭하여 색상을 스틱 피규어 패턴과 맞추는 인기 전략 퍼즐 게임입니다. 저희의 종합 가이드는 단계별 공략, 비디오 튜토리얼, 전략을 제공하여 모든 퍼즐을 마스터할 수 있도록 도와줍니다."
+      },
+      {
+        "title": "가이드를 사용하려면 고수여야 하나요?",
+        "description": "전혀 아닙니다! 저희 가이드는 초보자부터 고급 플레이어까지 모든 실력에 맞게 설계되었습니다. 신규 유저를 위한 기초 튜토리얼과 숙련자를 위한 고급 전략을 모두 제공합니다."
+      },
+      {
+        "title": "게임은 어떻게 시작하나요?",
+        "description": "GameName를 다운로드한 후, 1레벨부터 시작하여 기본 조작을 익히세요. 가구 모양의 블록을 드래그 앤 드롭하여 색상을 맞추고, 제한된 공간에서 신중하게 움직임을 계획하며 점점 더 어려워지는 퍼즐을 도전하세요!"
+      },
+      {
+        "title": "특정 레벨의 가이드는 어떻게 찾나요?",
+        "description": "빠른 검색 기능을 이용해 원하는 레벨의 가이드를 찾으세요. 레벨 번호, 난이도, 또는 겪고 있는 특정 문제로 검색할 수 있습니다."
+      },
+      {
+        "title": "비디오 가이드는 무료인가요?",
+        "description": "네! 모든 비디오 공략은 완전히 무료입니다. 저희는 게이밍 커뮤니티를 돕고자 모든 가이드를 무료로 제공합니다."
+      },
+      {
+        "title": "가이드는 얼마나 자주 업데이트되나요?",
+        "description": "GameName에 새로운 레벨과 콘텐츠가 추가될 때마다 가이드를 정기적으로 업데이트합니다. 커뮤니티 피드백을 반영한 새로운 전략과 팁도 추가됩니다."
+      },
+      {
+        "title": "사이트에서 게임을 다운로드할 수 있나요?",
+        "description": "공식 앱스토어에서 GameName를 다운로드할 수 있는 직접 링크를 제공합니다. 게임 파일을 직접 호스팅하지는 않지만, 안전하게 게임을 찾고 다운로드할 수 있도록 안내합니다."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "GameName를 마스터할 준비가 되셨나요?",
+    "description": "종합 가이드와 공략으로 퍼즐 정복 여정을 시작하세요.",
+    "buttons": [
+      {
+        "title": "공략 시작하기",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "게임 받기",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "GameName 플레이어를 위한 궁극의 공략 가이드. 종합 가이드, 비디오 튜토리얼, 전략으로 모든 컬러 퍼즐을 정복하세요.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName 모든 권리 보유.",
+    "nav": {
+      "items": [
+        {
+          "title": "소개",
+          "children": [
+            {
+              "title": "특징",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "자주 묻는 질문",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "자료실",
+          "children": [
+            {
+              "title": "블로그",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "게임 다운로드",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "개인정보 처리방침",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "이용 약관",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

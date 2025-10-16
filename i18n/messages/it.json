@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "Guida GameName - Soluzioni di tutti i livelli",
+    "description": "Soluzioni complete e strategie per il gioco di puzzle strategico GameName con blocchi a forma di mobili e schemi a omino stilizzato",
+    "keywords": "GameName, Puzzle di Colori, Gioco di Puzzle Strategico, Blocchi Mobili, Schemi Omino, Soluzione Gioco, Guida Livelli, Video Tutorial, Consigli Strategici, Download Gioco"
+  },
+  "user": {
+    "sign_in": "Accedi",
+    "sign_out": "Esci",
+    "credits": "Crediti",
+    "api_keys": "Chiavi API",
+    "my_orders": "I miei ordini",
+    "user_center": "Centro utente",
+    "admin_system": "Sistema amministratore",
+    "my_invites": "I miei inviti"
+  },
+  "sign_modal": {
+    "sign_in_title": "Accedi",
+    "sign_in_description": "Accedi al tuo account",
+    "sign_up_title": "Registrati",
+    "sign_up_description": "Crea un account",
+    "email_title": "Email",
+    "email_placeholder": "Inserisci qui la tua email",
+    "password_title": "Password",
+    "password_placeholder": "Inserisci qui la tua password",
+    "forgot_password": "Password dimenticata?",
+    "or": "Oppure",
+    "continue": "Continua",
+    "no_account": "Non hai un account?",
+    "email_sign_in": "Accedi con Email",
+    "google_sign_in": "Accedi con Google",
+    "github_sign_in": "Accedi con GitHub",
+    "close_title": "Chiudi",
+    "cancel_title": "Annulla"
+  },
+  "my_orders": {
+    "title": "I miei ordini",
+    "description": "ordini pagati con GameName.",
+    "no_orders": "Nessun ordine trovato",
+    "tip": "",
+    "activate_order": "Attiva ordine",
+    "actived": "Attivato",
+    "join_discord": "Unisciti a Discord",
+    "read_docs": "Leggi la documentazione",
+    "table": {
+      "order_no": "N° Ordine",
+      "email": "Email",
+      "product_name": "Nome prodotto",
+      "amount": "Importo",
+      "paid_at": "Pagato il",
+      "github_username": "Nome utente GitHub",
+      "status": "Stato"
+    }
+  },
+  "my_credits": {
+    "title": "I miei crediti",
+    "left_tip": "crediti rimasti: {left_credits}",
+    "no_credits": "Nessun record di crediti",
+    "recharge": "Ricarica",
+    "table": {
+      "trans_no": "N° Transazione",
+      "trans_type": "Tipo Transazione",
+      "credits": "Crediti",
+      "updated_at": "Aggiornato il",
+      "status": "Stato"
+    }
+  },
+  "api_keys": {
+    "title": "Chiavi API",
+    "tip": "Conserva la tua chiave API al sicuro per evitare perdite",
+    "no_api_keys": "Nessuna chiave API",
+    "create_api_key": "Crea chiave API",
+    "table": {
+      "name": "Nome",
+      "key": "Chiave",
+      "created_at": "Creato il"
+    },
+    "form": {
+      "name": "Nome",
+      "name_placeholder": "Nome chiave API",
+      "submit": "Invia"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Notizie, risorse e aggiornamenti sul gioco di puzzle strategico GameName",
+    "read_more_text": "Leggi di più"
+  },
+  "my_invites": {
+    "title": "I miei inviti",
+    "description": "Visualizza i tuoi record di invito",
+    "no_invites": "Nessun record di invito trovato",
+    "my_invite_link": "Il mio link di invito",
+    "edit_invite_link": "Modifica link di invito",
+    "copy_invite_link": "Copia link di invito",
+    "invite_code": "Codice invito",
+    "invite_tip": "Invita 1 amico ad acquistare, ricompensa $50.",
+    "invite_balance": "Saldo ricompensa invito",
+    "total_invite_count": "Numero totale inviti",
+    "total_paid_count": "Numero totale pagati",
+    "total_award_amount": "Importo totale premi",
+    "update_invite_code": "Imposta codice invito",
+    "update_invite_code_tip": "Inserisci il tuo codice invito personalizzato",
+    "update_invite_button": "Salva",
+    "no_orders": "Non puoi invitare altri prima di aver acquistato",
+    "no_affiliates": "Non sei autorizzato a invitare altri, contattaci per richiedere il permesso.",
+    "table": {
+      "invite_time": "Ora invito",
+      "invite_user": "Utente invitato",
+      "status": "Stato",
+      "reward_percent": "Percentuale ricompensa",
+      "reward_amount": "Importo ricompensa",
+      "pending": "In attesa",
+      "completed": "Completato"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Soluzione gioco",
+    "title": "Livelli di gioco",
+    "all_levels": "Tutti i livelli",
+    "level": "Livello",
+    "level_number": "Numero livello",
+    "difficulty": "Difficoltà",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "continue_level": "Continua",
+    "no_levels": "Nessun livello disponibile in questo gruppo",
+    "objectives": "Obiettivi",
+    "tips": "Suggerimenti",
+    "game_name": "GameName",
+    "time_limit": "Limite di tempo",
+    "step_guide": "Soluzione GameName - Guida passo passo alla risoluzione dei puzzle",
+    "level_info": "Info livello",
+    "video_not_available": "Video non disponibile",
+    "share_guide": "Condividi questa guida:",
+    "previous_level": "Livello precedente",
+    "next_level": "Livello successivo",
+    "level_not_found": "Livello non trovato",
+    "back_to_levels": "Torna ai livelli",
+    "rewards": "Ricompense",
+    "block_description": "Esplora e padroneggia nuove sfide di puzzle",
+    "copied": "Copiato!",
+    "copy_link": "Copia link",
+    "level_subtitle": "La guida definitiva per {game_name} {level} {level_number} - {description}, per aiutare i giocatori a padroneggiare l'avventura puzzle di GameName."
+  },
+  "download": {
+    "meta": {
+      "title": "Scarica GameName - App ufficiale di puzzle di colori",
+      "description": "Scarica l'app ufficiale di GameName per iOS e Android. Abbina blocchi a forma di mobili con schemi a omino stilizzato in questo avvincente gioco di puzzle strategico!"
+    },
+    "hero": {
+      "title": "Scarica GameName",
+      "description": "La sfida puzzle definitiva! Metti alla prova il tuo pensiero strategico trascinando e rilasciando blocchi a forma di mobili per abbinare i colori agli schemi a omino stilizzato corrispondenti. Pianifica con attenzione in uno spazio limitato attraverso livelli sempre più complessi.",
+      "video_not_supported": "Il tuo browser non supporta il tag video."
+    },
+    "features": {
+      "title": "Caratteristiche del gioco",
+      "subtitle": "Immergiti nel mondo strategico di GameName e goditi un'esperienza di risoluzione di puzzle unica con blocchi a forma di mobili e schemi a omino stilizzato.",
+      "cards": {
+        "cooking": {
+          "title": "Abbinamento strategico dei colori",
+          "description": "Esplora centinaia di livelli con difficoltà crescente, dal semplice abbinamento di colori a sfide strategiche complesse con blocchi a forma di mobili."
+        },
+        "restaurants": {
+          "title": "Modalità di gioco multiple",
+          "description": "Goditi diverse modalità puzzle tra cui classica, sfida a tempo e livelli evento speciali."
+        },
+        "relaxing": {
+          "title": "Gameplay stimolante per la mente",
+          "description": "Allena la tua mente con pensiero strategico e pianificazione attenta in questo avvincente puzzle con sfide di spazio limitato."
+        },
+        "characters": {
+          "title": "Esperienza coinvolgente",
+          "description": "Goditi animazioni fluide, effetti sonori soddisfacenti e feedback gratificanti mentre risolvi ogni puzzle."
+        },
+        "atmosphere": {
+          "title": "Grafica bellissima",
+          "description": "Colori vivaci, grafica fluida e interfaccia intuitiva rendono ogni sessione di gioco piacevole."
+        },
+        "mobile": {
+          "title": "Gioca ovunque",
+          "description": "Goditi GameName sul tuo dispositivo mobile, perfetto per sessioni di puzzle veloci ovunque e in qualsiasi momento."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Scarica ora",
+      "subtitle": "Disponibile per dispositivi iOS e Android"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Ottimizzato per tutti i dispositivi Android",
+        "feature2": "Aggiornamenti regolari con nuovi livelli",
+        "feature3": "Salvataggio su cloud per continuare i tuoi progressi su più dispositivi",
+        "requirements": "Richiede Android 6.0 o superiore",
+        "button": "Scarica per Android"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Progettato per iPhone e iPad",
+        "feature2": "Ottimizzato per le ultime funzionalità iOS",
+        "feature3": "Sincronizzazione iCloud per un gameplay senza interruzioni su più dispositivi",
+        "requirements": "Richiede iOS 12.0 o superiore",
+        "button": "Scarica per iOS"
+      }
+    },
+    "stats": {
+      "downloads": "Download",
+      "countries": "Paesi",
+      "rating": "Valutazione utenti"
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "subtitle": "Hai domande su GameName? Trova le risposte qui sotto.",
+      "questions": {
+        "q1": {
+          "question": "Come inizio a giocare?",
+          "answer": "Dopo aver scaricato GameName, inizia dal Livello 1 per imparare le meccaniche di base. Trascina e rilascia i blocchi a forma di mobili per abbinare i colori agli schemi a omino stilizzato, pianifica attentamente le tue mosse in uno spazio limitato e supera puzzle sempre più impegnativi!"
+        },
+        "q2": {
+          "question": "Il gioco è gratuito?",
+          "answer": "Sì, GameName è gratuito da scaricare e giocare. Sono disponibili acquisti in-app opzionali, ma puoi goderti l'esperienza puzzle principale senza spendere soldi."
+        },
+        "q3": {
+          "question": "Come sblocco nuovi livelli?",
+          "answer": "I nuovi livelli si sbloccano man mano che avanzi nel gioco. Completa i puzzle, guadagna stelle e risolvi sfide per scoprire livelli sempre più entusiasmanti."
+        },
+        "q4": {
+          "question": "Cosa faccio se incontro problemi?",
+          "answer": "Se riscontri problemi con il gioco, visita la nostra sezione di supporto o contattaci tramite l'app. Il nostro team è sempre pronto ad aiutarti per garantire un'esperienza di gioco fluida e piacevole."
+        }
+      }
+    }
+  }
+}

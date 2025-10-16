@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "關卡攻略",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "下載遊戲",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "部落格",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName：彩色方塊關卡指南",
+    "highlight_text": "GameName",
+    "description": "用我們最完整的詳細攻略、專家技巧與致勝策略，征服 GameName 的每一個挑戰——深入探索影片教學，利用極速搜尋功能即時找到解答，立即下載遊戲，開啟你的策略解謎冒險！",
+    "announcement": {
+      "label": "熱門",
+      "title": "🎉 GameName 全關卡通關攻略",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 透過詳細圖文與影片攻略，輕鬆通關每一關。",
+    "buttons": [
+      {
+        "title": "開始攻略",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "輸入關卡編號...",
+      "button": "前往關卡",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "什麼是 GameName",
+    "label": "介紹",
+    "description": "GameName 是一款令人上癮的策略益智遊戲，你需要拖曳家具造型方塊，將顏色與火柴人圖案對應。本站提供最完整的攻略，幫助你破解每一道謎題，挑戰最高分數。",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "全關卡資料庫",
+        "description": "從新手到高手，每一關都有詳細圖文步驟教學。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "影片攻略",
+        "description": "視覺化教學，展示最佳解法與策略。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "快速搜尋功能",
+        "description": "強大搜尋，立即找到你需要的關卡攻略。",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "為什麼選擇我們的 GameName 攻略",
+    "label": "優勢",
+    "description": "由解謎愛好者打造，最完整、最實用的 GameName 通關平台，專為玩家設計。",
+    "items": [
+      {
+        "title": "詳細策略",
+        "description": "每篇攻略都包含步驟說明、技巧與最佳策略，助你高效通關。",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "影片教學",
+        "description": "專家實戰影片，精準展示每一關的解法與時機。",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "快速搜尋",
+        "description": "強大搜尋與分類導航，任何關卡一鍵直達。",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "GameName 攻略平台特色",
+    "description": "掌握 GameName，成為解謎高手的所有必備資源。",
+    "items": [
+      {
+        "title": "全關卡圖文攻略",
+        "description": "每一關都有詳細步驟、目標、策略與滿星技巧。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "影片教學",
+        "description": "專家實戰影片，附解說與技巧分享。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "快速搜尋功能",
+        "description": "強大搜尋與分類導航，任何關卡一鍵直達。",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "策略技巧",
+        "description": "學習進階策略、時機掌握與最佳化技巧，提升分數。",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "遊戲下載連結",
+        "description": "官方商店下載連結，安全快速取得遊戲。",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "社群更新",
+        "description": "遊戲更新新關卡時，攻略同步上線，持續補充內容。",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "數據",
+    "title": "玩家喜愛我們的 GameName 攻略",
+    "description": "因為內容最完整、策略最實用。",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "活躍用戶",
+        "label": "50K+",
+        "description": "玩家"
+      },
+      {
+        "title": "關卡攻略",
+        "label": "500+",
+        "description": "圖文教學"
+      },
+      {
+        "title": "影片教學",
+        "label": "200+",
+        "description": "影片"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "常見問題",
+    "title": "GameName 攻略常見問答",
+    "description": "還有其他問題？歡迎透過客服聯絡我們。",
+    "items": [
+      {
+         "title": "什麼是 GameName？你們的攻略有什麼幫助？",
+         "description": "GameName 是一款熱門策略益智遊戲，玩家需拖曳家具造型方塊，將顏色與火柴人圖案對應。我們的攻略提供詳細圖文步驟、影片教學與策略，幫助你輕鬆破解每一道謎題。"
+      },
+      {
+        "title": "需要很厲害才能用你們的攻略嗎？",
+        "description": "完全不需要！我們的攻略適合所有玩家，從新手到高手皆可參考。新手有基礎教學，進階玩家有高階策略。"
+      },
+      {
+        "title": "如何開始遊玩？",
+        "description": "下載 GameName 後，從第一關開始學習基本操作。拖曳家具方塊對應顏色與火柴人圖案，善用有限空間規劃步驟，逐步挑戰更高難度！"
+      },
+      {
+        "title": "怎麼找特定關卡的攻略？",
+        "description": "使用我們的快速搜尋功能，輸入關卡編號、難度或遇到的挑戰，即可立即找到對應攻略。"
+      },
+      {
+        "title": "影片攻略免費觀看嗎？",
+        "description": "完全免費！我們相信幫助玩家是最重要的，所以所有影片攻略都可免費觀看。"
+      },
+      {
+        "title": "多久會更新攻略？",
+        "description": "每當 GameName 推出新關卡或內容時，我們都會同步更新攻略，也會根據玩家回饋補充新策略與技巧。"
+      },
+      {
+        "title": "可以直接從你們網站下載遊戲嗎？",
+        "description": "我們提供官方商店的下載連結，方便你安全取得遊戲，但不會直接提供遊戲檔案下載。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "準備好成為 GameName 高手了嗎？",
+    "description": "立即開始你的解謎之旅，參考我們最完整的攻略與教學！",
+    "buttons": [
+      {
+        "title": "開始攻略",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "取得遊戲",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "GameName 玩家專屬的終極攻略指南。最完整的圖文教學、影片攻略與策略，助你征服每一道彩色方塊謎題。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName 版權所有。",
+    "nav": {
+      "items": [
+        {
+          "title": "關於我們",
+          "children": [
+            {
+              "title": "平台特色",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "常見問題",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "資源專區",
+          "children": [
+            {
+              "title": "部落格",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "下載遊戲",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隱私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服務條款",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

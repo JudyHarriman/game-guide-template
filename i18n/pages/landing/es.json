@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Guía de Niveles",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "Descargar Juego",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "Blog",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName: Guía de Niveles de Rompecabezas de Colores",
+    "highlight_text": "GameName",
+    "description": "Domina cada desafío en GameName con nuestra colección definitiva de guías detalladas, consejos de expertos y estrategias ganadoras. Explora guías en video en profundidad, utiliza nuestra función de búsqueda ultrarrápida para encontrar soluciones al instante y descarga el juego ahora para comenzar tu aventura estratégica de rompecabezas.",
+    "announcement": {
+      "label": "Destacado",
+      "title": "🎉 Guía Completa de GameName",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 Domina cada nivel con nuestras guías detalladas y videos explicativos.",
+    "buttons": [
+      {
+        "title": "Comenzar Guía",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "Introduce el número de nivel...",
+      "button": "Ir al Nivel",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "¿Qué es GameName?",
+    "label": "Introducción",
+    "description": "GameName es un adictivo juego de rompecabezas estratégico donde arrastras y sueltas bloques con forma de muebles para emparejar colores con los patrones de figuras de palo correspondientes. Nuestras guías completas te ayudan a dominar cada rompecabezas y lograr la máxima puntuación.",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "Base de Datos Completa de Niveles",
+        "description": "Guías paso a paso para cada nivel, desde rompecabezas para principiantes hasta desafíos expertos.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "Guías en Video",
+        "description": "Guías visuales que muestran exactamente cómo resolver cada rompecabezas con estrategias óptimas.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "Función de Búsqueda Rápida",
+        "description": "Encuentra guías de niveles específicos al instante con nuestra potente función de búsqueda.",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "¿Por Qué Elegir Nuestras Guías de GameName?",
+    "label": "Beneficios",
+    "description": "Experimenta la plataforma de guías de GameName más completa y útil, diseñada por entusiastas de los rompecabezas para jugadores.",
+    "items": [
+      {
+        "title": "Estrategias Detalladas",
+        "description": "Cada guía incluye instrucciones paso a paso, consejos y estrategias óptimas para la máxima eficiencia.",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "Tutoriales en Video",
+        "description": "Mira videos de juego de expertos que muestran exactamente cómo resolver cada rompecabezas con el tiempo perfecto.",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "Búsqueda Rápida",
+        "description": "Encuentra cualquier guía de nivel al instante con nuestra potente función de búsqueda y navegación organizada.",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "Características Clave de Nuestras Guías de GameName",
+    "description": "Todo lo que necesitas para dominar GameName y convertirte en un experto resolviendo rompecabezas.",
+    "items": [
+      {
+        "title": "Guías Completas de Niveles",
+        "description": "Guías paso a paso para cada nivel, incluyendo objetivos, estrategias y consejos para obtener el máximo de estrellas.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "Tutoriales en Video",
+        "description": "Guías visuales que muestran el juego de expertos con comentarios y consejos.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "Función de Búsqueda Rápida",
+        "description": "Encuentra cualquier guía de nivel al instante con nuestra potente búsqueda y navegación organizada.",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "Consejos de Estrategia",
+        "description": "Aprende estrategias avanzadas, técnicas de tiempo y consejos de optimización para mejores puntuaciones.",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "Enlaces de Descarga del Juego",
+        "description": "Enlaces directos para descargar GameName desde las tiendas oficiales de aplicaciones.",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "Actualizaciones de la Comunidad",
+        "description": "Actualizaciones regulares con nuevas guías de niveles a medida que el juego se expande con nuevo contenido.",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "Estadísticas",
+    "title": "A los Jugadores les Encantan Nuestras Guías de GameName",
+    "description": "por su cobertura completa y estrategias útiles.",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "Usuarios Activos",
+        "label": "50K+",
+        "description": "Jugadores"
+      },
+      {
+        "title": "Guías de Niveles",
+        "label": "500+",
+        "description": "Guías"
+      },
+      {
+        "title": "Tutoriales en Video",
+        "label": "200+",
+        "description": "Videos"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "Preguntas Frecuentes",
+    "title": "Preguntas Frecuentes Sobre las Guías de GameName",
+    "description": "¿Tienes otra pregunta? Contáctanos a través de nuestros canales de soporte.",
+    "items": [
+      {
+         "title": "¿Qué es exactamente GameName y cómo ayudan sus guías?",
+         "description": "GameName es un popular juego de rompecabezas estratégico donde arrastras y sueltas bloques con forma de muebles para emparejar colores con los patrones de figuras de palo correspondientes. Nuestras guías completas proporcionan recorridos paso a paso, tutoriales en video y estrategias para ayudarte a dominar cada rompecabezas."
+      },
+      {
+        "title": "¿Necesito ser un jugador experto para usar sus guías?",
+        "description": "¡Para nada! Nuestras guías están diseñadas para todos los niveles, desde principiantes hasta jugadores avanzados. Ofrecemos tutoriales básicos para nuevos jugadores y estrategias avanzadas para los más experimentados."
+      },
+      {
+        "title": "¿Cómo empiezo a jugar?",
+        "description": "Después de descargar GameName, comienza con el Nivel 1 para aprender las mecánicas básicas. Arrastra y suelta bloques con forma de muebles para emparejar colores con los patrones de figuras de palo, planea tus movimientos cuidadosamente en el espacio limitado y avanza a través de rompecabezas cada vez más desafiantes."
+      },
+      {
+        "title": "¿Cómo encuentro guías para niveles específicos?",
+        "description": "Utiliza nuestra función de búsqueda rápida para encontrar guías de cualquier nivel específico. Puedes buscar por número de nivel, dificultad o desafíos concretos que enfrentas."
+      },
+      {
+        "title": "¿Los videos guía son gratuitos?",
+        "description": "¡Sí! Todos nuestros recorridos en video son completamente gratuitos. Creemos en ayudar a la comunidad de jugadores, por eso ofrecemos todas nuestras guías sin costo."
+      },
+      {
+        "title": "¿Con qué frecuencia actualizan las guías?",
+        "description": "Actualizamos nuestras guías regularmente a medida que se lanzan nuevos niveles y contenido en GameName. También añadimos nuevas estrategias y consejos basados en los comentarios de la comunidad."
+      },
+      {
+        "title": "¿Puedo descargar el juego desde su sitio?",
+        "description": "Proporcionamos enlaces directos para descargar GameName desde las tiendas oficiales de aplicaciones. No alojamos los archivos del juego, pero facilitamos encontrarlos y descargarlos de forma segura."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "¿Listo para Dominar GameName?",
+    "description": "Comienza tu viaje de resolución de rompecabezas con nuestras guías y recorridos completos.",
+    "buttons": [
+      {
+        "title": "Comenzar Guía",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "Get Game",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "La guía definitiva para los jugadores de GameName. Domina cada rompecabezas estratégico con nuestras guías completas, tutoriales en video y estrategias para el desafío definitivo de combinar colores.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName Todos los derechos reservados.",
+    "nav": {
+      "items": [
+        {
+          "title": "Acerca de",
+          "children": [
+            {
+              "title": "Características",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "Preguntas Frecuentes",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Recursos",
+          "children": [
+            {
+              "title": "Blog",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "Descargar Juego",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Política de Privacidad",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Términos de Servicio",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

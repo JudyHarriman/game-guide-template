@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Game Walkthrough",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "Download Game",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "Blog",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName: Color Puzzle Level Guide",
+    "highlight_text": "GameName",
+    "description": "Master every challenge in GameName with our ultimate collection of detailed walkthroughs, expert tips, and winning strategies – explore in-depth video guides, use our lightning-fast search feature to instantly find solutions, and download the game now to start your strategic puzzle adventure!",
+    "announcement": {
+      "label": "Hot",
+      "title": "🎉  Complete GameName Walkthrough Guide",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 Master every level with our detailed guides and video walkthroughs.",
+    "buttons": [
+      {
+        "title": "Start Walkthrough",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "Enter level number...",
+      "button": "Go to Level",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "What is GameName",
+    "label": "Introduce",
+    "description": "GameName is an addictive strategic puzzle game where you drag and drop furniture-shaped blocks to match colors with corresponding stick figure patterns. Our comprehensive guides help you master every puzzle and achieve the highest scores.",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "Complete Level Database",
+        "description": "Step-by-step walkthroughs for every level, from beginner puzzles to expert challenges.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "Video Walkthroughs",
+        "description": "Visual guides showing exactly how to solve each puzzle with optimal strategies.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "Quick Search Function",
+        "description": "Find specific level guides instantly with our powerful search feature.",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Why Choose Our GameName Guides",
+    "label": "Benefits",
+    "description": "Experience the most complete and helpful GameName walkthrough platform designed by puzzle enthusiasts for players.",
+    "items": [
+      {
+        "title": "Detailed Strategies",
+        "description": "Every guide includes step-by-step instructions, tips, and optimal strategies for maximum efficiency.",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "Video Tutorials",
+        "description": "Watch expert gameplay videos showing exactly how to solve each puzzle with perfect timing.",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "Quick Search",
+        "description": "Find any level guide instantly with our powerful search function and organized navigation.",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "Key Features of Our GameName Guides",
+    "description": "Everything you need to master GameName and become a puzzle-solving expert.",
+    "items": [
+      {
+        "title": "Complete Level Walkthroughs",
+        "description": "Step-by-step guides for every level, including objectives, strategies, and tips for maximum stars.",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "Video Tutorials",
+        "description": "Visual walkthroughs showing expert gameplay with commentary and tips.",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "Quick Search Function",
+        "description": "Find any level guide instantly with our powerful search and organized navigation.",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "Strategy Tips",
+        "description": "Learn advanced strategies, timing techniques, and optimization tips for better scores.",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "Game Download Links",
+        "description": "Direct links to download GameName from official app stores.",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "Community Updates",
+        "description": "Regular updates with new level guides as the game expands with new content.",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "Stats",
+    "title": "Players Love Our GameName Guides",
+    "description": "for their comprehensive coverage and helpful strategies.",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "Active Users",
+        "label": "50K+",
+        "description": "Players"
+      },
+      {
+        "title": "Level Guides",
+        "label": "500+",
+        "description": "Walkthroughs"
+      },
+      {
+        "title": "Video Tutorials",
+        "label": "200+",
+        "description": "Videos"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently Asked Questions About GameName Guides",
+    "description": "Have another question? Contact us through our support channels.",
+    "items": [
+      {
+         "title": "What exactly is GameName and how do your guides help?",
+         "description": "GameName is a popular strategic puzzle game where you drag and drop furniture-shaped blocks to match colors with corresponding stick figure patterns. Our comprehensive guides provide step-by-step walkthroughs, video tutorials, and strategies to help you master every puzzle."
+      },
+      {
+        "title": "Do I need to be an expert gamer to use your guides?",
+        "description": "Not at all! Our guides are designed for all skill levels, from complete beginners to advanced players. We provide basic tutorials for new players and advanced strategies for experienced gamers."
+      },
+      {
+        "title": "How do I start playing?",
+        "description": "After downloading GameName, start with Level 1 to learn the basic mechanics. Drag and drop furniture-shaped blocks to match colors with stick figure patterns, plan your moves carefully in limited space, and work your way through increasingly challenging puzzles!"
+      },
+      {
+        "title": "How do I find guides for specific levels?",
+        "description": "Use our quick search function to find guides for any specific level. You can search by level number, difficulty, or specific challenges you're facing."
+      },
+      {
+        "title": "Are the video guides free to watch?",
+        "description": "Yes! All our video walkthroughs are completely free. We believe in helping the gaming community, so we provide all our guides at no cost."
+      },
+      {
+        "title": "How often do you update the guides?",
+        "description": "We regularly update our guides as new levels and content are released in GameName. We also add new strategies and tips based on community feedback."
+      },
+      {
+        "title": "Can I download the game from your site?",
+        "description": "We provide direct links to download GameName from official app stores. We don't host the game files, but we make it easy to find and download the game safely."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Ready to Master GameName?",
+    "description": "Start your puzzle-solving journey with our comprehensive guides and walkthroughs.",
+    "buttons": [
+      {
+        "title": "Start Walkthrough",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "Get Game",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "The ultimate walkthrough guide for GameName players. Master every strategic puzzle with our comprehensive guides, video tutorials, and strategies for the ultimate color-matching challenge.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "About",
+          "children": [
+            {
+              "title": "Features",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "FAQ",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Resources",
+          "children": [
+            {
+              "title": "Blog",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "Download Game",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

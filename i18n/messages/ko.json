@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "드롭 어웨이 가이드 - 모든 레벨 공략",
+    "description": "가구 모양 블록과 스틱 피규어 패턴이 있는 드롭 어웨이 전략 퍼즐 게임의 완벽한 공략과 전략",
+    "keywords": "드롭 어웨이, 컬러 퍼즐, 전략 퍼즐 게임, 가구 블록, 스틱 피규어 패턴, 게임 공략, 레벨 가이드, 비디오 튜토리얼, 전략 팁, 게임 다운로드"
+  },
+  "user": {
+    "sign_in": "로그인",
+    "sign_out": "로그아웃",
+    "credits": "크레딧",
+    "api_keys": "API 키",
+    "my_orders": "내 주문",
+    "user_center": "유저 센터",
+    "admin_system": "관리 시스템",
+    "my_invites": "내 초대"
+  },
+  "sign_modal": {
+    "sign_in_title": "로그인",
+    "sign_in_description": "계정에 로그인하세요",
+    "sign_up_title": "회원가입",
+    "sign_up_description": "계정 만들기",
+    "email_title": "이메일",
+    "email_placeholder": "이메일을 입력하세요",
+    "password_title": "비밀번호",
+    "password_placeholder": "비밀번호를 입력하세요",
+    "forgot_password": "비밀번호를 잊으셨나요?",
+    "or": "또는",
+    "continue": "계속",
+    "no_account": "계정이 없으신가요?",
+    "email_sign_in": "이메일로 로그인",
+    "google_sign_in": "Google로 로그인",
+    "github_sign_in": "GitHub로 로그인",
+    "close_title": "닫기",
+    "cancel_title": "취소"
+  },
+  "my_orders": {
+    "title": "내 주문",
+    "description": "드롭 어웨이로 결제한 주문.",
+    "no_orders": "주문 내역이 없습니다",
+    "tip": "",
+    "activate_order": "주문 활성화",
+    "actived": "활성화됨",
+    "join_discord": "디스코드 참여",
+    "read_docs": "문서 읽기",
+    "table": {
+      "order_no": "주문 번호",
+      "email": "이메일",
+      "product_name": "상품명",
+      "amount": "금액",
+      "paid_at": "결제일",
+      "github_username": "GitHub 사용자명",
+      "status": "상태"
+    }
+  },
+  "my_credits": {
+    "title": "내 크레딧",
+    "left_tip": "남은 크레딧: {left_credits}",
+    "no_credits": "크레딧 기록 없음",
+    "recharge": "충전",
+    "table": {
+      "trans_no": "거래 번호",
+      "trans_type": "거래 유형",
+      "credits": "크레딧",
+      "updated_at": "업데이트 날짜",
+      "status": "상태"
+    }
+  },
+  "api_keys": {
+    "title": "API 키",
+    "tip": "API 키를 안전하게 보관하여 유출을 방지하세요",
+    "no_api_keys": "API 키 없음",
+    "create_api_key": "API 키 생성",
+    "table": {
+      "name": "이름",
+      "key": "키",
+      "created_at": "생성일"
+    },
+    "form": {
+      "name": "이름",
+      "name_placeholder": "API 키 이름",
+      "submit": "제출"
+    }
+  },
+  "blog": {
+    "title": "블로그",
+    "description": "드롭 어웨이 전략 퍼즐 게임의 소식, 자료, 업데이트",
+    "read_more_text": "더 읽기"
+  },
+  "my_invites": {
+    "title": "내 초대",
+    "description": "초대 내역 보기",
+    "no_invites": "초대 내역이 없습니다",
+    "my_invite_link": "내 초대 링크",
+    "edit_invite_link": "초대 링크 수정",
+    "copy_invite_link": "초대 링크 복사",
+    "invite_code": "초대 코드",
+    "invite_tip": "친구 1명을 초대해 구매 시 $50 보상.",
+    "invite_balance": "초대 보상 잔액",
+    "total_invite_count": "총 초대 수",
+    "total_paid_count": "총 결제 수",
+    "total_award_amount": "총 보상 금액",
+    "update_invite_code": "초대 코드 설정",
+    "update_invite_code_tip": "사용자 지정 초대 코드를 입력하세요",
+    "update_invite_button": "저장",
+    "no_orders": "구매 전에는 다른 사람을 초대할 수 없습니다",
+    "no_affiliates": "초대 권한이 없습니다. 권한 신청을 위해 문의해 주세요.",
+    "table": {
+      "invite_time": "초대 시간",
+      "invite_user": "초대한 유저",
+      "status": "상태",
+      "reward_percent": "보상 비율",
+      "reward_amount": "보상 금액",
+      "pending": "대기 중",
+      "completed": "완료"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "게임 공략",
+    "title": "게임 레벨",
+    "all_levels": "모든 레벨",
+    "level": "레벨",
+    "level_number": "레벨 번호",
+    "difficulty": "난이도",
+    "easy": "쉬움",
+    "medium": "보통",
+    "hard": "어려움",
+    "continue_level": "계속",
+    "no_levels": "이 그룹에 사용 가능한 레벨이 없습니다",
+    "objectives": "목표",
+    "tips": "팁",
+    "game_name": "드롭 어웨이",
+    "time_limit": "시간 제한",
+    "step_guide": "드롭 어웨이 공략 - 단계별 퍼즐 해결 가이드",
+    "level_info": "레벨 정보",
+    "video_not_available": "비디오를 사용할 수 없습니다",
+    "share_guide": "이 가이드 공유:",
+    "previous_level": "이전 레벨",
+    "next_level": "다음 레벨",
+    "level_not_found": "레벨을 찾을 수 없습니다",
+    "back_to_levels": "레벨 목록으로 돌아가기",
+    "rewards": "보상",
+    "block_description": "새로운 퍼즐 도전을 탐험하고 마스터하세요",
+    "copied": "복사됨!",
+    "copy_link": "링크 복사",
+    "level_subtitle": "{game_name} {level} {level_number} - {description}의 궁극 가이드로, 플레이어가 드롭 어웨이 퍼즐 모험을 마스터하도록 돕습니다."
+  },
+  "download": {
+    "meta": {
+      "title": "드롭 어웨이 다운로드 - 공식 컬러 퍼즐 게임 앱",
+      "description": "iOS와 Android용 공식 드롭 어웨이 컬러 퍼즐 게임 앱을 다운로드하세요. 가구 모양 블록과 스틱 피규어 패턴을 매치하는 중독성 있는 전략 퍼즐 게임!"
+    },
+    "hero": {
+      "title": "드롭 어웨이 다운로드",
+      "description": "궁극의 퍼즐 도전! 가구 모양 블록을 드래그 앤 드롭하여 색상을 스틱 피규어 패턴과 맞추며 전략적 사고를 시험하세요. 제한된 공간에서 신중하게 계획하며 점점 더 복잡해지는 레벨을 공략하세요.",
+      "video_not_supported": "브라우저가 비디오 태그를 지원하지 않습니다."
+    },
+    "features": {
+      "title": "게임 특징",
+      "subtitle": "드롭 어웨이의 전략적 세계에 빠져 가구 모양 블록과 스틱 피규어 패턴이 있는 독특한 퍼즐 경험을 즐기세요.",
+      "cards": {
+        "cooking": {
+          "title": "전략적 색상 매칭",
+          "description": "간단한 색상 매칭부터 가구 모양 블록이 있는 복잡한 전략 도전까지 난이도가 점점 높아지는 수백 개의 레벨을 탐험하세요."
+        },
+        "restaurants": {
+          "title": "다양한 게임 모드",
+          "description": "클래식, 타임 챌린지, 특별 이벤트 레벨 등 다양한 퍼즐 모드를 즐기세요."
+        },
+        "relaxing": {
+          "title": "두뇌 자극 게임플레이",
+          "description": "제한된 공간에서 전략적으로 생각하고 신중하게 계획하며 두뇌를 단련하는 중독성 퍼즐 게임입니다."
+        },
+        "characters": {
+          "title": "몰입감 있는 경험",
+          "description": "퍼즐을 풀 때마다 부드러운 애니메이션, 만족스러운 효과음, 보상 피드백을 즐기세요."
+        },
+        "atmosphere": {
+          "title": "아름다운 비주얼",
+          "description": "선명한 색상, 부드러운 그래픽, 직관적인 인터페이스로 모든 퍼즐 세션이 즐겁습니다."
+        },
+        "mobile": {
+          "title": "언제 어디서나 플레이",
+          "description": "모바일 기기에서 드롭 어웨이를 즐기며 언제 어디서나 빠른 퍼즐 세션을 즐기세요."
+        }
+      }
+    },
+    "download_section": {
+      "title": "지금 다운로드",
+      "subtitle": "iOS 및 Android 기기에서 이용 가능"
+    },
+    "platforms": {
+      "android": {
+        "title": "안드로이드",
+        "feature1": "모든 안드로이드 기기 최적화",
+        "feature2": "새로운 레벨이 정기적으로 업데이트",
+        "feature3": "클라우드 저장으로 여러 기기에서 진행 이어가기",
+        "requirements": "Android 6.0 이상 필요",
+        "button": "안드로이드용 다운로드"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "iPhone 및 iPad용 설계",
+        "feature2": "최신 iOS 기능에 최적화",
+        "feature3": "iCloud 동기화로 여러 기기에서 원활한 플레이",
+        "requirements": "iOS 12.0 이상 필요",
+        "button": "iOS용 다운로드"
+      }
+    },
+    "stats": {
+      "downloads": "다운로드",
+      "countries": "국가",
+      "rating": "유저 평점"
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "subtitle": "드롭 어웨이에 대해 궁금한 점이 있으신가요? 아래에서 답변을 확인하세요.",
+      "questions": {
+        "q1": {
+          "question": "어떻게 게임을 시작하나요?",
+          "answer": "드롭 어웨이를 다운로드한 후 1레벨부터 시작하여 기본 메커니즘을 익히세요. 가구 모양 블록을 드래그 앤 드롭하여 색상을 스틱 피규어 패턴과 맞추고, 제한된 공간에서 신중하게 움직임을 계획하며 점점 더 어려워지는 퍼즐을 해결하세요!"
+        },
+        "q2": {
+          "question": "게임은 무료인가요?",
+          "answer": "네, 드롭 어웨이는 무료로 다운로드 및 플레이할 수 있습니다. 선택적 인앱 결제가 있지만, 돈을 쓰지 않아도 핵심 퍼즐 경험을 즐길 수 있습니다."
+        },
+        "q3": {
+          "question": "새로운 레벨은 어떻게 해금하나요?",
+          "answer": "게임을 진행하면서 새로운 레벨이 해금됩니다. 퍼즐을 완료하고, 별을 획득하며, 도전을 해결해 더 흥미로운 레벨을 만나보세요."
+        },
+        "q4": {
+          "question": "문제가 발생하면 어떻게 하나요?",
+          "answer": "게임에서 문제가 발생하면 지원 섹션을 방문하거나 앱을 통해 문의해 주세요. 저희 팀이 퍼즐 경험이 원활하도록 항상 도와드릴 준비가 되어 있습니다."
+        }
+      }
+    }
+  }
+}

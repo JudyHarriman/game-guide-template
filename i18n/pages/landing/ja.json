@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "ゲーム攻略",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "ゲームをダウンロード",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "ブログ",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName：カラーパズルレベルガイド",
+    "highlight_text": "GameName",
+    "description": "GameNameのあらゆるチャレンジを、詳細な攻略、専門的なヒント、勝利の戦略で完全制覇！充実したビデオガイドを探索し、超高速検索機能ですぐに解決策を見つけ、今すぐゲームをダウンロードして戦略的なパズルアドベンチャーを始めよう！",
+    "announcement": {
+      "label": "注目",
+      "title": "🎉 GameName完全攻略ガイド",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 詳細なガイドとビデオ攻略で全レベルをマスターしよう。",
+    "buttons": [
+      {
+        "title": "攻略を始める",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "レベル番号を入力...",
+      "button": "レベルへ移動",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "GameNameとは",
+    "label": "紹介",
+    "description": "GameNameは、家具の形をしたブロックをドラッグ＆ドロップして、スティックフィギュアのパターンと色を合わせる中毒性のある戦略パズルゲームです。私たちの包括的なガイドで、すべてのパズルを攻略し、最高得点を目指しましょう。",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "全レベルデータベース",
+        "description": "初心者から上級者まで、すべてのレベルのステップバイステップ攻略。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "ビデオ攻略",
+        "description": "最適な戦略で各パズルの解き方をビジュアルで解説。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "高速検索機能",
+        "description": "強力な検索機能ですぐに特定レベルのガイドを発見。",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "GameNameガイドを選ぶ理由",
+    "label": "利点",
+    "description": "パズル愛好家がプレイヤーのために設計した、最も充実したGameName攻略プラットフォームを体験しよう。",
+    "items": [
+      {
+        "title": "詳細な戦略",
+        "description": "すべてのガイドに、効率最大化のための手順・ヒント・最適戦略を掲載。",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "ビデオチュートリアル",
+        "description": "専門家のプレイ動画で、完璧なタイミングの解法を視聴可能。",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "高速検索",
+        "description": "強力な検索機能と整理されたナビゲーションで、どのレベルガイドも即発見。",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "GameNameガイドの主な特徴",
+    "description": "GameNameを極め、パズルの達人になるために必要なすべて。",
+    "items": [
+      {
+        "title": "全レベル攻略",
+        "description": "各レベルの目標・戦略・星獲得のコツまで網羅したステップバイステップガイド。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "ビデオチュートリアル",
+        "description": "専門家のプレイと解説・ヒント付きのビジュアル攻略。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "高速検索機能",
+        "description": "強力な検索と整理されたナビゲーションで、どのレベルガイドも即発見。",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "戦略ヒント",
+        "description": "上級戦略やタイミングテクニック、スコアアップの最適化ヒントを学ぼう。",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "ゲームダウンロードリンク",
+        "description": "公式アプリストアからGameNameを直接ダウンロード可能。",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "コミュニティ更新",
+        "description": "新コンテンツ追加時に新レベルガイドを定期更新。",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "統計",
+    "title": "プレイヤーに愛されるGameNameガイド",
+    "description": "充実した内容と役立つ戦略で高評価。",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "アクティブユーザー",
+        "label": "50K+",
+        "description": "プレイヤー"
+      },
+      {
+        "title": "レベルガイド",
+        "label": "500+",
+        "description": "攻略"
+      },
+      {
+        "title": "ビデオチュートリアル",
+        "label": "200+",
+        "description": "動画"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "よくある質問",
+    "title": "GameNameガイドに関するよくある質問",
+    "description": "他に質問があれば、サポート窓口までご連絡ください。",
+    "items": [
+      {
+        "title": "GameNameとは何で、ガイドはどのように役立ちますか？",
+        "description": "GameNameは、家具型ブロックをドラッグ＆ドロップしてスティックフィギュアの色パターンを合わせる人気の戦略パズルゲームです。私たちのガイドは、ステップバイステップの攻略、ビデオチュートリアル、戦略で全パズル攻略をサポートします。"
+      },
+      {
+        "title": "ガイドを使うのに上級者である必要はありますか？",
+        "description": "全く必要ありません！ガイドは初心者から上級者まで全レベル対応。新規プレイヤー向けの基本チュートリアルから、経験者向けの上級戦略まで提供します。"
+      },
+      {
+        "title": "プレイを始めるには？",
+        "description": "GameNameをダウンロード後、レベル1から基本操作を学びましょう。家具型ブロックをドラッグ＆ドロップして色を合わせ、限られたスペースで計画的に進め、難易度の高いパズルに挑戦してください！"
+      },
+      {
+        "title": "特定レベルのガイドはどうやって探せますか？",
+        "description": "高速検索機能で、任意のレベルガイドをすぐに見つけられます。レベル番号や難易度、直面している課題で検索可能です。"
+      },
+      {
+        "title": "ビデオガイドは無料で見られますか？",
+        "description": "はい！すべてのビデオ攻略は完全無料です。ゲーマーコミュニティ支援のため、全ガイドを無償提供しています。"
+      },
+      {
+        "title": "ガイドはどのくらいの頻度で更新されますか？",
+        "description": "GameNameの新レベルやコンテンツ追加時に定期的にガイドを更新。コミュニティのフィードバックを元に新戦略やヒントも追加します。"
+      },
+      {
+        "title": "サイトからゲームをダウンロードできますか？",
+        "description": "公式アプリストアへの直接リンクを提供しています。ゲームファイル自体はホストしていませんが、安全に見つけてダウンロードできるようサポートします。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "GameNameを極める準備はできましたか？",
+    "description": "充実したガイドと攻略で、パズル解決の旅を始めましょう。",
+    "buttons": [
+      {
+        "title": "攻略を始める",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "ゲームを入手",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "GameNameプレイヤーのための究極の攻略ガイド。詳細なガイド、ビデオチュートリアル、戦略で、究極のカラーマッチパズルに挑戦しよう。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "概要",
+          "children": [
+            {
+              "title": "特徴",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "よくある質問",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "リソース",
+          "children": [
+            {
+              "title": "ブログ",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "ゲームをダウンロード",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "プライバシーポリシー",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "利用規約",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

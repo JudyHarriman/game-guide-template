@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "GameName Guide – Alle Level-Lösungen",
+    "description": "Komplette Lösungen und Strategien für das strategische Puzzlespiel GameName mit möbelförmigen Blöcken und Strichmännchen-Mustern",
+    "keywords": "GameName, Farb-Puzzle, Strategisches Puzzlespiel, Möbelblöcke, Strichmännchen-Muster, Spiel-Lösung, Level-Guide, Video-Tutorial, Strategie-Tipps, Spiel-Download"
+  },
+  "user": {
+    "sign_in": "Anmelden",
+    "sign_out": "Abmelden",
+    "credits": "Guthaben",
+    "api_keys": "API-Schlüssel",
+    "my_orders": "Meine Bestellungen",
+    "user_center": "Benutzerzentrum",
+    "admin_system": "Admin-System",
+    "my_invites": "Meine Einladungen"
+  },
+  "sign_modal": {
+    "sign_in_title": "Anmelden",
+    "sign_in_description": "Melden Sie sich bei Ihrem Konto an",
+    "sign_up_title": "Registrieren",
+    "sign_up_description": "Konto erstellen",
+    "email_title": "E-Mail",
+    "email_placeholder": "Geben Sie hier Ihre E-Mail ein",
+    "password_title": "Passwort",
+    "password_placeholder": "Geben Sie hier Ihr Passwort ein",
+    "forgot_password": "Passwort vergessen?",
+    "or": "Oder",
+    "continue": "Weiter",
+    "no_account": "Noch kein Konto?",
+    "email_sign_in": "Mit E-Mail anmelden",
+    "google_sign_in": "Mit Google anmelden",
+    "github_sign_in": "Mit GitHub anmelden",
+    "close_title": "Schließen",
+    "cancel_title": "Abbrechen"
+  },
+  "my_orders": {
+    "title": "Meine Bestellungen",
+    "description": "Bestellungen, die mit GameName bezahlt wurden.",
+    "no_orders": "Keine Bestellungen gefunden",
+    "tip": "",
+    "activate_order": "Bestellung aktivieren",
+    "actived": "Aktiviert",
+    "join_discord": "Discord beitreten",
+    "read_docs": "Dokumentation lesen",
+    "table": {
+      "order_no": "Bestellnummer",
+      "email": "E-Mail",
+      "product_name": "Produktname",
+      "amount": "Betrag",
+      "paid_at": "Bezahlt am",
+      "github_username": "GitHub-Benutzername",
+      "status": "Status"
+    }
+  },
+  "my_credits": {
+    "title": "Mein Guthaben",
+    "left_tip": "Verbleibendes Guthaben: {left_credits}",
+    "no_credits": "Keine Guthabenaufzeichnungen",
+    "recharge": "Aufladen",
+    "table": {
+      "trans_no": "Transaktionsnr.",
+      "trans_type": "Transaktionstyp",
+      "credits": "Guthaben",
+      "updated_at": "Aktualisiert am",
+      "status": "Status"
+    }
+  },
+  "api_keys": {
+    "title": "API-Schlüssel",
+    "tip": "Bitte bewahren Sie Ihren API-Schlüssel sicher auf, um Lecks zu vermeiden",
+    "no_api_keys": "Keine API-Schlüssel",
+    "create_api_key": "API-Schlüssel erstellen",
+    "table": {
+      "name": "Name",
+      "key": "Schlüssel",
+      "created_at": "Erstellt am"
+    },
+    "form": {
+      "name": "Name",
+      "name_placeholder": "API-Schlüssel Name",
+      "submit": "Absenden"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Neuigkeiten, Ressourcen und Updates zum strategischen Puzzlespiel GameName",
+    "read_more_text": "Mehr lesen"
+  },
+  "my_invites": {
+    "title": "Meine Einladungen",
+    "description": "Sehen Sie Ihre Einladungsaufzeichnungen",
+    "no_invites": "Keine Einladungen gefunden",
+    "my_invite_link": "Mein Einladungslink",
+    "edit_invite_link": "Einladungslink bearbeiten",
+    "copy_invite_link": "Einladungslink kopieren",
+    "invite_code": "Einladungscode",
+    "invite_tip": "Laden Sie 1 Freund zum Kauf ein, Belohnung $50.",
+    "invite_balance": "Einladungs-Belohnungsguthaben",
+    "total_invite_count": "Gesamtanzahl Einladungen",
+    "total_paid_count": "Gesamtanzahl Käufe",
+    "total_award_amount": "Gesamte Belohnungssumme",
+    "update_invite_code": "Einladungscode festlegen",
+    "update_invite_code_tip": "Geben Sie Ihren eigenen Einladungscode ein",
+    "update_invite_button": "Speichern",
+    "no_orders": "Sie können andere erst einladen, nachdem Sie gekauft haben",
+    "no_affiliates": "Sie dürfen keine anderen einladen, bitte kontaktieren Sie uns für eine Freischaltung.",
+    "table": {
+      "invite_time": "Einladungszeit",
+      "invite_user": "Eingeladener Nutzer",
+      "status": "Status",
+      "reward_percent": "Belohnungsprozentsatz",
+      "reward_amount": "Belohnungsbetrag",
+      "pending": "Ausstehend",
+      "completed": "Abgeschlossen"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Spiel-Lösung",
+    "title": "Spiel-Level",
+    "all_levels": "Alle Level",
+    "level": "Level",
+    "level_number": "Levelnummer",
+    "difficulty": "Schwierigkeit",
+    "easy": "Einfach",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "continue_level": "Fortsetzen",
+    "no_levels": "Keine Level in dieser Gruppe verfügbar",
+    "objectives": "Ziele",
+    "tips": "Tipps",
+    "game_name": "GameName",
+    "time_limit": "Zeitlimit",
+    "step_guide": "GameName Lösung – Schritt-für-Schritt-Anleitung zur Puzzle-Lösung",
+    "level_info": "Level-Info",
+    "video_not_available": "Video nicht verfügbar",
+    "share_guide": "Teile diesen Guide:",
+    "previous_level": "Vorheriges Level",
+    "next_level": "Nächstes Level",
+    "level_not_found": "Level nicht gefunden",
+    "back_to_levels": "Zurück zu den Leveln",
+    "rewards": "Belohnungen",
+    "block_description": "Entdecke und meistere neue Puzzle-Herausforderungen",
+    "copied": "Kopiert!",
+    "copy_link": "Link kopieren",
+    "level_subtitle": "Der ultimative Guide für {game_name} {level} {level_number} – {description}, hilft Spielern, das Puzzle-Abenteuer von GameName zu meistern."
+  },
+  "download": {
+    "meta": {
+      "title": "GameName herunterladen – Offizielle Farb-Puzzle-App",
+      "description": "Laden Sie die offizielle GameName Farb-Puzzle-App für iOS und Android herunter. Kombinieren Sie möbelförmige Blöcke mit Strichmännchen-Mustern in diesem süchtig machenden strategischen Puzzlespiel!"
+    },
+    "hero": {
+      "title": "GameName herunterladen",
+      "description": "Die ultimative Puzzle-Herausforderung! Testen Sie Ihr strategisches Denken, indem Sie möbelförmige Blöcke ziehen und ablegen, um Farben mit den entsprechenden Strichmännchen-Mustern zu kombinieren. Planen Sie sorgfältig im begrenzten Raum durch immer komplexere Level.",
+      "video_not_supported": "Ihr Browser unterstützt das Video-Tag nicht."
+    },
+    "features": {
+      "title": "Spiel-Features",
+      "subtitle": "Tauchen Sie ein in die strategische Welt von GameName und genießen Sie ein einzigartiges Puzzle-Erlebnis mit möbelförmigen Blöcken und Strichmännchen-Mustern.",
+      "cards": {
+        "cooking": {
+          "title": "Strategisches Farb-Matching",
+          "description": "Entdecken Sie Hunderte von Leveln mit steigendem Schwierigkeitsgrad, von einfachem Farb-Matching bis zu komplexen strategischen Herausforderungen mit möbelförmigen Blöcken."
+        },
+        "restaurants": {
+          "title": "Mehrere Spielmodi",
+          "description": "Genießen Sie verschiedene Puzzle-Modi, darunter Klassik, Zeit-Herausforderung und spezielle Event-Levels."
+        },
+        "relaxing": {
+          "title": "Gehirntraining",
+          "description": "Trainieren Sie Ihr Gehirn mit strategischem Denken und sorgfältiger Planung in diesem süchtig machenden Puzzle-Spiel mit begrenztem Platz."
+        },
+        "characters": {
+          "title": "Fesselndes Erlebnis",
+          "description": "Genießen Sie flüssige Animationen, zufriedenstellende Soundeffekte und belohnendes Feedback, während Sie jedes Puzzle lösen."
+        },
+        "atmosphere": {
+          "title": "Schöne Optik",
+          "description": "Lebendige Farben, flüssige Grafiken und eine intuitive Benutzeroberfläche machen jede Puzzle-Sitzung angenehm."
+        },
+        "mobile": {
+          "title": "Überall spielen",
+          "description": "Genießen Sie GameName auf Ihrem Mobilgerät – perfekt für schnelle Puzzle-Sessions jederzeit und überall."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Jetzt herunterladen",
+      "subtitle": "Verfügbar für iOS- und Android-Geräte"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Optimiert für alle Android-Geräte",
+        "feature2": "Regelmäßige Updates mit neuen Leveln",
+        "feature3": "Cloud-Speicherung für Fortschritt auf allen Geräten",
+        "requirements": "Erfordert Android 6.0 oder neuer",
+        "button": "Für Android herunterladen"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Entwickelt für iPhone und iPad",
+        "feature2": "Optimiert für neueste iOS-Funktionen",
+        "feature3": "iCloud-Synchronisation für nahtloses Spielen auf allen Geräten",
+        "requirements": "Erfordert iOS 12.0 oder neuer",
+        "button": "Für iOS herunterladen"
+      }
+    },
+    "stats": {
+      "downloads": "Downloads",
+      "countries": "Länder",
+      "rating": "Benutzerbewertung"
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "subtitle": "Haben Sie Fragen zu GameName? Hier finden Sie Antworten.",
+      "questions": {
+        "q1": {
+          "question": "Wie beginne ich zu spielen?",
+          "answer": "Nach dem Herunterladen von GameName starten Sie mit Level 1, um die Grundmechanik zu erlernen. Ziehen und legen Sie möbelförmige Blöcke, um Farben mit Strichmännchen-Mustern zu kombinieren, planen Sie Ihre Züge sorgfältig im begrenzten Raum und arbeiten Sie sich durch immer schwierigere Puzzles!"
+        },
+        "q2": {
+          "question": "Ist das Spiel kostenlos?",
+          "answer": "Ja, GameName ist kostenlos herunterzuladen und zu spielen. Es gibt optionale In-App-Käufe, aber Sie können das Hauptspiel auch ohne Ausgaben genießen."
+        },
+        "q3": {
+          "question": "Wie schalte ich neue Level frei?",
+          "answer": "Neue Level werden freigeschaltet, während Sie im Spiel voranschreiten. Lösen Sie Puzzles, verdienen Sie Sterne und meistern Sie Herausforderungen, um weitere spannende Level zu entdecken."
+        },
+        "q4": {
+          "question": "Was tun bei Problemen?",
+          "answer": "Wenn Sie Probleme mit dem Spiel haben, besuchen Sie bitte unseren Support-Bereich oder kontaktieren Sie uns über die App. Unser Team hilft Ihnen gerne, damit Ihr Puzzle-Erlebnis reibungslos und angenehm bleibt."
+        }
+      }
+    }
+  }
+}

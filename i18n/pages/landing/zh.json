@@ -1,0 +1,299 @@
+{
+  "template": "GameName",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "GameName",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "关卡攻略",
+          "url": "/levels",
+          "icon": "RiGamepadLine"
+        },
+        {
+          "title": "游戏下载",
+          "url": "/download",
+          "icon": "RiDownloadLine"
+        },
+        {
+          "title": "博客",
+          "url": "posts",
+          "icon": "RiArticleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "GameName：彩色拼图关卡指南",
+    "highlight_text": "GameName",
+    "description": "通过我们最全的详细攻略、专家技巧和制胜策略，轻松征服 GameName 的每一个挑战——探索深度视频教程，使用极速搜索功能瞬间找到解法，立即下载游戏，开启你的策略拼图冒险！",
+    "announcement": {
+      "label": "热门",
+      "title": "🎉  GameName 全关卡通关攻略",
+      "url": "/#walkthroughs"
+    },
+    "tip": "🎮 通过我们的详细攻略和视频教程，轻松掌握每一关。",
+    "buttons": [
+      {
+        "title": "开始攻略",
+        "icon": "RiGamepadFill",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false,
+    "search": {
+      "placeholder": "输入关卡编号...",
+      "button": "前往关卡",
+      "icon": "arrow-right"
+    }
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "什么是 GameName",
+    "label": "介绍",
+    "description": "GameName 是一款上瘾的策略拼图游戏，你需要拖拽家具形状的方块，将颜色与对应的小人图案匹配。我们的全方位攻略帮助你掌握每个谜题，获得最高分数。",
+    "image": {
+      "src": "/imgs/features/pic1.png"
+    },
+    "items": [
+      {
+        "title": "全关卡数据库",
+        "description": "涵盖每一关的详细图文攻略，从新手到专家难题一应俱全。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "视频通关演示",
+        "description": "可视化教程，展示每个谜题的最佳解法和策略。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "快速搜索功能",
+        "description": "通过强大的搜索功能，瞬间找到你需要的关卡攻略。",
+        "icon": "RiSearchLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "为什么选择我们的 GameName 攻略",
+    "label": "优势",
+    "description": "体验由拼图爱好者为玩家打造的最全面、最实用的 GameName 通关平台。",
+    "items": [
+      {
+        "title": "详细策略",
+        "description": "每份攻略都包含分步讲解、技巧和最优策略，助你高效通关。",
+        "icon": "RiBookOpenLine",
+        "image": {
+          "src": "/imgs/features/pic2.png"
+        }
+      },
+      {
+        "title": "视频教程",
+        "description": "观看专家实况演示，精准把握每个谜题的解法与时机。",
+        "icon": "RiVideoLine",
+        "image": {
+          "src": "/imgs/features/pic3.png"
+        }
+      },
+      {
+        "title": "快速搜索",
+        "description": "通过强大的搜索和清晰的导航，瞬间找到任意关卡攻略。",
+        "icon": "RiSearchLine",
+        "image": {
+          "src": "/imgs/features/pic4.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "GameName 攻略核心特色",
+    "description": "助你成为 GameName 拼图高手的所有必备功能。",
+    "items": [
+      {
+        "title": "全关卡通关攻略",
+        "description": "每一关的分步讲解，包含目标、策略和满星技巧。",
+        "icon": "RiGamepadLine"
+      },
+      {
+        "title": "视频教程",
+        "description": "专家实况讲解，配有解说和技巧分享。",
+        "icon": "RiVideoLine"
+      },
+      {
+        "title": "快速搜索功能",
+        "description": "通过强大搜索和清晰导航，瞬间定位任意关卡攻略。",
+        "icon": "RiSearchLine"
+      },
+      {
+        "title": "策略技巧",
+        "description": "学习进阶策略、时机把控和优化技巧，提升分数。",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "游戏下载链接",
+        "description": "官方应用商店直达下载链接，安全便捷。",
+        "icon": "RiDownloadLine"
+      },
+      {
+        "title": "社区更新",
+        "description": "游戏内容更新时，第一时间补充新关卡攻略。",
+        "icon": "RiCommunityLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "数据",
+    "title": "玩家喜爱我们的 GameName 攻略",
+    "description": "因其全面覆盖和实用策略而备受好评。",
+    "icon": "RiGamepadFill",
+    "items": [
+      {
+        "title": "活跃用户",
+        "label": "50K+",
+        "description": "玩家"
+      },
+      {
+        "title": "关卡攻略",
+        "label": "500+",
+        "description": "通关攻略"
+      },
+      {
+        "title": "视频教程",
+        "label": "200+",
+        "description": "视频"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "常见问题",
+    "title": "GameName 攻略常见问题",
+    "description": "还有其他疑问？欢迎通过我们的支持渠道联系我们。",
+    "items": [
+      {
+        "title": "GameName 到底是什么？你们的攻略如何帮助我？",
+        "description": "GameName 是一款热门的策略拼图游戏，你需要拖拽家具形状的方块，将颜色与小人图案匹配。我们的全方位攻略提供分步讲解、视频教程和策略，助你轻松通关每个谜题。"
+      },
+      {
+        "title": "使用你们的攻略需要是高手吗？",
+        "description": "完全不需要！我们的攻略适合所有水平玩家，从新手到高手。新手有基础教程，进阶玩家有高级策略。"
+      },
+      {
+        "title": "如何开始游戏？",
+        "description": "下载 GameName 后，从第1关开始学习基本操作。拖拽家具方块匹配颜色与小人图案，在有限空间内合理规划，逐步挑战更高难度的谜题！"
+      },
+      {
+        "title": "如何查找特定关卡的攻略？",
+        "description": "使用我们的快速搜索功能，输入关卡编号、难度或遇到的难题，即可找到对应攻略。"
+      },
+      {
+        "title": "视频攻略是免费的吗？",
+        "description": "是的！我们所有的视频通关演示完全免费。我们致力于帮助玩家社区，所有攻略均免费开放。"
+      },
+      {
+        "title": "你们多久更新一次攻略？",
+        "description": "每当 GameName 有新关卡或内容更新时，我们都会及时补充新攻略，也会根据社区反馈不断完善策略和技巧。"
+      },
+      {
+        "title": "可以在你们网站下载游戏吗？",
+        "description": "我们提供官方应用商店的直达下载链接，不托管游戏文件，确保你能安全便捷地获取游戏。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "准备好精通 GameName 了吗？",
+    "description": "用我们的全方位攻略和通关指南，开启你的拼图闯关之旅。",
+    "buttons": [
+      {
+        "title": "开始攻略",
+        "url": "/#walkthroughs",
+        "target": "_self",
+        "icon": "RiDownloadLine",
+        "variant": "default"
+      },
+      {
+        "title": "获取游戏",
+        "icon": "RiGamepadFill",
+        "url": "/download",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "GameName",
+      "description": "GameName 玩家专属的终极通关攻略站。通过我们的全方位攻略、视频教程和策略，轻松征服每一道彩色拼图挑战。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "GameName"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • GameName 版权所有.",
+    "nav": {
+      "items": [
+        {
+          "title": "关于我们",
+          "children": [
+            {
+              "title": "特色功能",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "常见问题",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "资源",
+          "children": [
+            {
+              "title": "博客",
+              "url": "/posts",
+              "target": "_self"
+            },
+            {
+              "title": "游戏下载",
+              "url": "/download",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

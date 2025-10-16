@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "Guía de GameName - Soluciones de Todos los Niveles",
+    "description": "Soluciones completas y estrategias para el juego de rompecabezas estratégico GameName con bloques en forma de muebles y patrones de figuras de palo",
+    "keywords": "GameName, Rompecabezas de Colores, Juego de Rompecabezas Estratégico, Bloques de Muebles, Patrones de Figuras de Palo, Guía de Juego, Guía de Niveles, Video Tutorial, Consejos de Estrategia, Descargar Juego"
+  },
+  "user": {
+    "sign_in": "Iniciar sesión",
+    "sign_out": "Cerrar sesión",
+    "credits": "Créditos",
+    "api_keys": "Claves API",
+    "my_orders": "Mis pedidos",
+    "user_center": "Centro de usuario",
+    "admin_system": "Sistema de administración",
+    "my_invites": "Mis invitaciones"
+  },
+  "sign_modal": {
+    "sign_in_title": "Iniciar sesión",
+    "sign_in_description": "Inicia sesión en tu cuenta",
+    "sign_up_title": "Registrarse",
+    "sign_up_description": "Crea una cuenta",
+    "email_title": "Correo electrónico",
+    "email_placeholder": "Introduce tu correo electrónico aquí",
+    "password_title": "Contraseña",
+    "password_placeholder": "Introduce tu contraseña aquí",
+    "forgot_password": "¿Olvidaste tu contraseña?",
+    "or": "O",
+    "continue": "Continuar",
+    "no_account": "¿No tienes una cuenta?",
+    "email_sign_in": "Iniciar sesión con correo electrónico",
+    "google_sign_in": "Iniciar sesión con Google",
+    "github_sign_in": "Iniciar sesión con GitHub",
+    "close_title": "Cerrar",
+    "cancel_title": "Cancelar"
+  },
+  "my_orders": {
+    "title": "Mis pedidos",
+    "description": "pedidos pagados con GameName.",
+    "no_orders": "No se encontraron pedidos",
+    "tip": "",
+    "activate_order": "Activar pedido",
+    "actived": "Activado",
+    "join_discord": "Unirse a Discord",
+    "read_docs": "Leer documentación",
+    "table": {
+      "order_no": "Nº de pedido",
+      "email": "Correo electrónico",
+      "product_name": "Nombre del producto",
+      "amount": "Cantidad",
+      "paid_at": "Pagado en",
+      "github_username": "Usuario de GitHub",
+      "status": "Estado"
+    }
+  },
+  "my_credits": {
+    "title": "Mis créditos",
+    "left_tip": "créditos restantes: {left_credits}",
+    "no_credits": "No hay registros de créditos",
+    "recharge": "Recargar",
+    "table": {
+      "trans_no": "Nº de transacción",
+      "trans_type": "Tipo de transacción",
+      "credits": "Créditos",
+      "updated_at": "Actualizado en",
+      "status": "Estado"
+    }
+  },
+  "api_keys": {
+    "title": "Claves API",
+    "tip": "Por favor, mantén tu clave API segura para evitar filtraciones",
+    "no_api_keys": "No hay claves API",
+    "create_api_key": "Crear clave API",
+    "table": {
+      "name": "Nombre",
+      "key": "Clave",
+      "created_at": "Creado en"
+    },
+    "form": {
+      "name": "Nombre",
+      "name_placeholder": "Nombre de la clave API",
+      "submit": "Enviar"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Noticias, recursos y actualizaciones sobre el juego de rompecabezas estratégico GameName",
+    "read_more_text": "Leer más"
+  },
+  "my_invites": {
+    "title": "Mis invitaciones",
+    "description": "Ver tus registros de invitación",
+    "no_invites": "No se encontraron registros de invitación",
+    "my_invite_link": "Mi enlace de invitación",
+    "edit_invite_link": "Editar enlace de invitación",
+    "copy_invite_link": "Copiar enlace de invitación",
+    "invite_code": "Código de invitación",
+    "invite_tip": "Invita a 1 amigo a comprar, recompensa de $50.",
+    "invite_balance": "Saldo de recompensas por invitación",
+    "total_invite_count": "Total de invitaciones",
+    "total_paid_count": "Total de pagos",
+    "total_award_amount": "Monto total de premios",
+    "update_invite_code": "Establecer código de invitación",
+    "update_invite_code_tip": "Introduce tu código de invitación personalizado",
+    "update_invite_button": "Guardar",
+    "no_orders": "No puedes invitar a otros antes de comprar",
+    "no_affiliates": "No tienes permiso para invitar a otros, por favor contáctanos para solicitar permiso.",
+    "table": {
+      "invite_time": "Hora de invitación",
+      "invite_user": "Usuario invitado",
+      "status": "Estado",
+      "reward_percent": "Porcentaje de recompensa",
+      "reward_amount": "Monto de recompensa",
+      "pending": "Pendiente",
+      "completed": "Completado"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Guía del juego",
+    "title": "Niveles del juego",
+    "all_levels": "Todos los niveles",
+    "level": "Nivel",
+    "level_number": "Número de nivel",
+    "difficulty": "Dificultad",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "continue_level": "Continuar",
+    "no_levels": "No hay niveles disponibles en este grupo",
+    "objectives": "Objetivos",
+    "tips": "Consejos",
+    "game_name": "GameName",
+    "time_limit": "Límite de tiempo",
+    "step_guide": "Guía de GameName - Solución paso a paso",
+    "level_info": "Información del nivel",
+    "video_not_available": "Video no disponible",
+    "share_guide": "Comparte esta guía:",
+    "previous_level": "Nivel anterior",
+    "next_level": "Siguiente nivel",
+    "level_not_found": "Nivel no encontrado",
+    "back_to_levels": "Volver a los niveles",
+    "rewards": "Recompensas",
+    "block_description": "Explora y domina nuevos desafíos de rompecabezas",
+    "copied": "¡Copiado!",
+    "copy_link": "Copiar enlace",
+    "level_subtitle": "La guía definitiva para {game_name} {level} {level_number} - {description}, ayudando a los jugadores a dominar la aventura de rompecabezas de GameName."
+  },
+  "download": {
+    "meta": {
+      "title": "Descargar GameName - App Oficial de Rompecabezas de Colores",
+      "description": "Descarga la app oficial de GameName para iOS y Android. ¡Combina bloques en forma de muebles con patrones de figuras de palo en este adictivo juego de rompecabezas estratégico!"
+    },
+    "hero": {
+      "title": "Descargar GameName",
+      "description": "¡El desafío definitivo de rompecabezas! Pon a prueba tu pensamiento estratégico arrastrando y soltando bloques en forma de muebles para combinar colores con los patrones de figuras de palo correspondientes. Planifica cuidadosamente en un espacio limitado a través de niveles cada vez más complejos.",
+      "video_not_supported": "Tu navegador no soporta la etiqueta de video."
+    },
+    "features": {
+      "title": "Características del juego",
+      "subtitle": "Sumérgete en el mundo estratégico de GameName y disfruta de una experiencia única resolviendo rompecabezas con bloques en forma de muebles y patrones de figuras de palo.",
+      "cards": {
+        "cooking": {
+          "title": "Combinación estratégica de colores",
+          "description": "Explora cientos de niveles con dificultad creciente, desde combinaciones de colores simples hasta desafíos estratégicos complejos con bloques en forma de muebles."
+        },
+        "restaurants": {
+          "title": "Múltiples modos de juego",
+          "description": "Disfruta de diferentes modos de rompecabezas, incluyendo clásico, desafío de tiempo y niveles de eventos especiales."
+        },
+        "relaxing": {
+          "title": "Jugabilidad estimulante",
+          "description": "Ejercita tu mente con pensamiento estratégico y planificación cuidadosa en este adictivo juego de rompecabezas con desafíos de espacio limitado."
+        },
+        "characters": {
+          "title": "Experiencia envolvente",
+          "description": "Disfruta de animaciones fluidas, efectos de sonido satisfactorios y retroalimentación gratificante al resolver cada rompecabezas."
+        },
+        "atmosphere": {
+          "title": "Visuales hermosos",
+          "description": "Colores vibrantes, gráficos suaves e interfaz intuitiva hacen que cada sesión de rompecabezas sea agradable."
+        },
+        "mobile": {
+          "title": "Juega en cualquier lugar",
+          "description": "Disfruta GameName en tu dispositivo móvil, perfecto para sesiones rápidas de rompecabezas en cualquier momento y lugar."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Descargar ahora",
+      "subtitle": "Disponible para dispositivos iOS y Android"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Optimizado para todos los dispositivos Android",
+        "feature2": "Actualizaciones regulares con nuevos niveles",
+        "feature3": "Guardado en la nube para continuar tu progreso en varios dispositivos",
+        "requirements": "Requiere Android 6.0 o superior",
+        "button": "Descargar para Android"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Diseñado para iPhone y iPad",
+        "feature2": "Optimizado para las últimas funciones de iOS",
+        "feature3": "Sincronización con iCloud para una experiencia fluida en todos tus dispositivos",
+        "requirements": "Requiere iOS 12.0 o superior",
+        "button": "Descargar para iOS"
+      }
+    },
+    "stats": {
+      "downloads": "Descargas",
+      "countries": "Países",
+      "rating": "Valoración de usuarios"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "subtitle": "¿Tienes preguntas sobre GameName? Encuentra respuestas a continuación.",
+      "questions": {
+        "q1": {
+          "question": "¿Cómo empiezo a jugar?",
+          "answer": "Después de descargar GameName, comienza con el Nivel 1 para aprender las mecánicas básicas. Arrastra y suelta bloques en forma de muebles para combinar colores con los patrones de figuras de palo, planifica tus movimientos cuidadosamente en un espacio limitado y avanza a través de rompecabezas cada vez más desafiantes."
+        },
+        "q2": {
+          "question": "¿El juego es gratis?",
+          "answer": "Sí, GameName es gratis para descargar y jugar. Hay compras opcionales dentro de la aplicación, pero puedes disfrutar la experiencia principal de rompecabezas sin gastar dinero."
+        },
+        "q3": {
+          "question": "¿Cómo desbloqueo nuevos niveles?",
+          "answer": "Los nuevos niveles se desbloquean a medida que avanzas en el juego. Completa rompecabezas, gana estrellas y resuelve desafíos para descubrir más niveles emocionantes."
+        },
+        "q4": {
+          "question": "¿Qué hago si tengo problemas?",
+          "answer": "Si experimentas algún problema con el juego, por favor visita nuestra sección de soporte o contáctanos a través de la app. Nuestro equipo siempre está listo para ayudarte y asegurar que tu experiencia resolviendo rompecabezas sea fluida y agradable."
+        }
+      }
+    }
+  }
+}

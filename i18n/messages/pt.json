@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "Guia GameName - Passo a Passo de Todos os Níveis",
+    "description": "Guias completos e estratégias para o jogo de quebra-cabeça estratégico GameName com blocos em forma de móveis e padrões de bonecos de palito",
+    "keywords": "GameName, Quebra-cabeça de Cores, Jogo de Quebra-cabeça Estratégico, Blocos de Móveis, Padrões de Bonecos de Palito, Passo a Passo do Jogo, Guia de Níveis, Tutorial em Vídeo, Dicas de Estratégia, Download do Jogo"
+  },
+  "user": {
+    "sign_in": "Entrar",
+    "sign_out": "Sair",
+    "credits": "Créditos",
+    "api_keys": "Chaves de API",
+    "my_orders": "Meus Pedidos",
+    "user_center": "Central do Usuário",
+    "admin_system": "Sistema Admin",
+    "my_invites": "Meus Convites"
+  },
+  "sign_modal": {
+    "sign_in_title": "Entrar",
+    "sign_in_description": "Entre na sua conta",
+    "sign_up_title": "Registrar",
+    "sign_up_description": "Crie uma conta",
+    "email_title": "Email",
+    "email_placeholder": "Digite seu email aqui",
+    "password_title": "Senha",
+    "password_placeholder": "Digite sua senha aqui",
+    "forgot_password": "Esqueceu a senha?",
+    "or": "Ou",
+    "continue": "Continuar",
+    "no_account": "Não tem uma conta?",
+    "email_sign_in": "Entrar com Email",
+    "google_sign_in": "Entrar com Google",
+    "github_sign_in": "Entrar com GitHub",
+    "close_title": "Fechar",
+    "cancel_title": "Cancelar"
+  },
+  "my_orders": {
+    "title": "Meus Pedidos",
+    "description": "pedidos pagos com GameName.",
+    "no_orders": "Nenhum pedido encontrado",
+    "tip": "",
+    "activate_order": "Ativar Pedido",
+    "actived": "Ativado",
+    "join_discord": "Entrar no Discord",
+    "read_docs": "Ler Documentação",
+    "table": {
+      "order_no": "Nº do Pedido",
+      "email": "Email",
+      "product_name": "Nome do Produto",
+      "amount": "Valor",
+      "paid_at": "Pago em",
+      "github_username": "Usuário do GitHub",
+      "status": "Status"
+    }
+  },
+  "my_credits": {
+    "title": "Meus Créditos",
+    "left_tip": "créditos restantes: {left_credits}",
+    "no_credits": "Nenhum registro de créditos",
+    "recharge": "Recarregar",
+    "table": {
+      "trans_no": "Nº da Transação",
+      "trans_type": "Tipo de Transação",
+      "credits": "Créditos",
+      "updated_at": "Atualizado em",
+      "status": "Status"
+    }
+  },
+  "api_keys": {
+    "title": "Chaves de API",
+    "tip": "Por favor, mantenha sua chave de API segura para evitar vazamentos",
+    "no_api_keys": "Nenhuma chave de API",
+    "create_api_key": "Criar Chave de API",
+    "table": {
+      "name": "Nome",
+      "key": "Chave",
+      "created_at": "Criado em"
+    },
+    "form": {
+      "name": "Nome",
+      "name_placeholder": "Nome da Chave de API",
+      "submit": "Enviar"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Notícias, recursos e atualizações sobre o jogo de quebra-cabeça estratégico GameName",
+    "read_more_text": "Leia Mais"
+  },
+  "my_invites": {
+    "title": "Meus Convites",
+    "description": "Veja seus registros de convite",
+    "no_invites": "Nenhum registro de convite encontrado",
+    "my_invite_link": "Meu Link de Convite",
+    "edit_invite_link": "Editar Link de Convite",
+    "copy_invite_link": "Copiar Link de Convite",
+    "invite_code": "Código de Convite",
+    "invite_tip": "Convide 1 amigo para comprar, ganhe $50 de recompensa.",
+    "invite_balance": "Saldo de Recompensa de Convite",
+    "total_invite_count": "Total de Convites",
+    "total_paid_count": "Total de Pagamentos",
+    "total_award_amount": "Valor Total de Prêmios",
+    "update_invite_code": "Definir Código de Convite",
+    "update_invite_code_tip": "Digite seu código de convite personalizado",
+    "update_invite_button": "Salvar",
+    "no_orders": "Você não pode convidar outros antes de comprar",
+    "no_affiliates": "Você não tem permissão para convidar outros, por favor, entre em contato para solicitar permissão.",
+    "table": {
+      "invite_time": "Hora do Convite",
+      "invite_user": "Usuário Convidado",
+      "status": "Status",
+      "reward_percent": "Percentual de Recompensa",
+      "reward_amount": "Valor da Recompensa",
+      "pending": "Pendente",
+      "completed": "Concluído"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Passo a Passo do Jogo",
+    "title": "Níveis do Jogo",
+    "all_levels": "Todos os Níveis",
+    "level": "Nível",
+    "level_number": "Número do Nível",
+    "difficulty": "Dificuldade",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "continue_level": "Continuar",
+    "no_levels": "Nenhum nível disponível neste grupo",
+    "objectives": "Objetivos",
+    "tips": "Dicas",
+    "game_name": "GameName",
+    "time_limit": "Limite de Tempo",
+    "step_guide": "Guia GameName - Passo a passo para resolver o quebra-cabeça",
+    "level_info": "Informações do Nível",
+    "video_not_available": "Vídeo não disponível",
+    "share_guide": "Compartilhe este Guia:",
+    "previous_level": "Nível",
+    "next_level": "Nível",
+    "level_not_found": "Nível não encontrado",
+    "back_to_levels": "Voltar para Níveis",
+    "rewards": "Recompensas",
+    "block_description": "Explore e domine novos desafios de quebra-cabeça",
+    "copied": "Copiado!",
+    "copy_link": "Copiar link",
+    "level_subtitle": "O guia definitivo para {game_name} {level} {level_number} - {description}, ajudando jogadores a dominar a aventura de quebra-cabeça do GameName."
+  },
+  "download": {
+    "meta": {
+      "title": "Baixar GameName - App Oficial de Quebra-cabeça de Cores",
+      "description": "Baixe o aplicativo oficial GameName de quebra-cabeça de cores para iOS e Android. Combine blocos em forma de móveis com padrões de bonecos de palito neste viciante jogo estratégico!"
+    },
+    "hero": {
+      "title": "Baixar GameName",
+      "description": "O desafio de quebra-cabeça definitivo! Teste seu raciocínio estratégico arrastando e soltando blocos em forma de móveis para combinar cores com os padrões de bonecos de palito correspondentes. Planeje cuidadosamente em espaço limitado através de níveis cada vez mais complexos.",
+      "video_not_supported": "Seu navegador não suporta a tag de vídeo."
+    },
+    "features": {
+      "title": "Recursos do Jogo",
+      "subtitle": "Mergulhe no mundo estratégico de GameName e aproveite uma experiência única de resolução de quebra-cabeças com blocos em forma de móveis e padrões de bonecos de palito.",
+      "cards": {
+        "cooking": {
+          "title": "Combinação Estratégica de Cores",
+          "description": "Explore centenas de níveis com dificuldade crescente, desde combinações simples de cores até desafios estratégicos complexos com blocos em forma de móveis."
+        },
+        "restaurants": {
+          "title": "Vários Modos de Jogo",
+          "description": "Aproveite diferentes modos de quebra-cabeça, incluindo clássico, desafio de tempo e níveis de eventos especiais."
+        },
+        "relaxing": {
+          "title": "Jogabilidade Estimulante",
+          "description": "Exercite seu cérebro com raciocínio estratégico e planejamento cuidadoso neste viciante jogo de quebra-cabeça com desafios de espaço limitado."
+        },
+        "characters": {
+          "title": "Experiência Envolvente",
+          "description": "Aproveite animações suaves, efeitos sonoros satisfatórios e feedback recompensador ao resolver cada quebra-cabeça."
+        },
+        "atmosphere": {
+          "title": "Visuais Bonitos",
+          "description": "Cores vibrantes, gráficos suaves e interface intuitiva tornam cada sessão de resolução de quebra-cabeças agradável."
+        },
+        "mobile": {
+          "title": "Jogue em Qualquer Lugar",
+          "description": "Aproveite GameName no seu dispositivo móvel, perfeito para sessões rápidas de quebra-cabeça a qualquer hora, em qualquer lugar."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Baixe Agora",
+      "subtitle": "Disponível para dispositivos iOS e Android"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Otimizado para todos os dispositivos Android",
+        "feature2": "Atualizações regulares com novos níveis",
+        "feature3": "Salvamento em nuvem para continuar seu progresso em vários dispositivos",
+        "requirements": "Requer Android 6.0 ou superior",
+        "button": "Baixar para Android"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Projetado para iPhone e iPad",
+        "feature2": "Otimizado para os recursos mais recentes do iOS",
+        "feature3": "Sincronização com iCloud para jogabilidade contínua em vários dispositivos",
+        "requirements": "Requer iOS 12.0 ou superior",
+        "button": "Baixar para iOS"
+      }
+    },
+    "stats": {
+      "downloads": "Downloads",
+      "countries": "Países",
+      "rating": "Avaliação dos Usuários"
+    },
+    "faq": {
+      "title": "Perguntas Frequentes",
+      "subtitle": "Tem dúvidas sobre o GameName? Encontre respostas abaixo.",
+      "questions": {
+        "q1": {
+          "question": "Como começo a jogar?",
+          "answer": "Após baixar o GameName, comece pelo Nível 1 para aprender as mecânicas básicas. Arraste e solte blocos em forma de móveis para combinar cores com padrões de bonecos de palito, planeje seus movimentos cuidadosamente em espaço limitado e avance por quebra-cabeças cada vez mais desafiadores!"
+        },
+        "q2": {
+          "question": "O jogo é gratuito?",
+          "answer": "Sim, GameName é gratuito para baixar e jogar. Existem compras opcionais no aplicativo, mas você pode aproveitar a experiência principal do quebra-cabeça sem gastar dinheiro."
+        },
+        "q3": {
+          "question": "Como desbloqueio novos níveis?",
+          "answer": "Novos níveis são desbloqueados conforme você avança no jogo. Complete quebra-cabeças, ganhe estrelas e resolva desafios para descobrir níveis ainda mais emocionantes."
+        },
+        "q4": {
+          "question": "O que faço se encontrar problemas?",
+          "answer": "Se você tiver algum problema com o jogo, visite nossa seção de suporte ou entre em contato pelo aplicativo. Nossa equipe está sempre pronta para ajudar e garantir que sua experiência de resolução de quebra-cabeças seja tranquila e divertida."
+        }
+      }
+    }
+  }
+}

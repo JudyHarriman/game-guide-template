@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "GameName 攻略 - 全关卡通关指南",
+    "description": "GameName 策略益智游戏全关卡通关攻略与技巧，包含家具造型方块与火柴人图案玩法详解",
+    "keywords": "GameName, 彩色拼图, 策略益智游戏, 家具方块, 火柴人图案, 游戏攻略, 关卡指南, 视频教程, 策略技巧, 游戏下载"
+  },
+  "user": {
+    "sign_in": "登录",
+    "sign_out": "退出登录",
+    "credits": "积分",
+    "api_keys": "API 密钥",
+    "my_orders": "我的订单",
+    "user_center": "个人中心",
+    "admin_system": "管理系统",
+    "my_invites": "我的邀请"
+  },
+  "sign_modal": {
+    "sign_in_title": "登录",
+    "sign_in_description": "登录您的账户",
+    "sign_up_title": "注册",
+    "sign_up_description": "创建新账户",
+    "email_title": "邮箱",
+    "email_placeholder": "请输入您的邮箱",
+    "password_title": "密码",
+    "password_placeholder": "请输入您的密码",
+    "forgot_password": "忘记密码？",
+    "or": "或",
+    "continue": "继续",
+    "no_account": "还没有账户？",
+    "email_sign_in": "邮箱登录",
+    "google_sign_in": "Google 登录",
+    "github_sign_in": "GitHub 登录",
+    "close_title": "关闭",
+    "cancel_title": "取消"
+  },
+  "my_orders": {
+    "title": "我的订单",
+    "description": "通过 GameName 支付的订单。",
+    "no_orders": "未找到订单",
+    "tip": "",
+    "activate_order": "激活订单",
+    "actived": "已激活",
+    "join_discord": "加入 Discord",
+    "read_docs": "阅读文档",
+    "table": {
+      "order_no": "订单号",
+      "email": "邮箱",
+      "product_name": "产品名称",
+      "amount": "金额",
+      "paid_at": "支付时间",
+      "github_username": "GitHub 用户名",
+      "status": "状态"
+    }
+  },
+  "my_credits": {
+    "title": "我的积分",
+    "left_tip": "剩余积分：{left_credits}",
+    "no_credits": "暂无积分记录",
+    "recharge": "充值",
+    "table": {
+      "trans_no": "交易号",
+      "trans_type": "交易类型",
+      "credits": "积分",
+      "updated_at": "更新时间",
+      "status": "状态"
+    }
+  },
+  "api_keys": {
+    "title": "API 密钥",
+    "tip": "请妥善保管您的 API 密钥，避免泄露",
+    "no_api_keys": "暂无 API 密钥",
+    "create_api_key": "创建 API 密钥",
+    "table": {
+      "name": "名称",
+      "key": "密钥",
+      "created_at": "创建时间"
+    },
+    "form": {
+      "name": "名称",
+      "name_placeholder": "API 密钥名称",
+      "submit": "提交"
+    }
+  },
+  "blog": {
+    "title": "博客",
+    "description": "GameName 策略益智游戏的新闻、资源与更新",
+    "read_more_text": "阅读更多"
+  },
+  "my_invites": {
+    "title": "我的邀请",
+    "description": "查看您的邀请记录",
+    "no_invites": "暂无邀请记录",
+    "my_invite_link": "我的邀请链接",
+    "edit_invite_link": "编辑邀请链接",
+    "copy_invite_link": "复制邀请链接",
+    "invite_code": "邀请码",
+    "invite_tip": "邀请 1 位好友购买，奖励 $50。",
+    "invite_balance": "邀请奖励余额",
+    "total_invite_count": "总邀请人数",
+    "total_paid_count": "总付费人数",
+    "total_award_amount": "累计奖励金额",
+    "update_invite_code": "设置邀请码",
+    "update_invite_code_tip": "输入您的自定义邀请码",
+    "update_invite_button": "保存",
+    "no_orders": "购买后才能邀请他人",
+    "no_affiliates": "您暂无邀请权限，请联系我们申请。",
+    "table": {
+      "invite_time": "邀请时间",
+      "invite_user": "被邀请用户",
+      "status": "状态",
+      "reward_percent": "奖励比例",
+      "reward_amount": "奖励金额",
+      "pending": "待处理",
+      "completed": "已完成"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "游戏攻略",
+    "title": "游戏关卡",
+    "all_levels": "全部关卡",
+    "level": "关卡",
+    "level_number": "关卡编号",
+    "difficulty": "难度",
+    "easy": "简单",
+    "medium": "中等",
+    "hard": "困难",
+    "continue_level": "继续",
+    "no_levels": "该分组暂无关卡",
+    "objectives": "目标",
+    "tips": "提示",
+    "game_name": "GameName",
+    "time_limit": "时间限制",
+    "step_guide": "GameName 通关攻略 - 步骤详解",
+    "level_info": "关卡信息",
+    "video_not_available": "暂无视频",
+    "share_guide": "分享本攻略：",
+    "previous_level": "上一关",
+    "next_level": "下一关",
+    "level_not_found": "未找到该关卡",
+    "back_to_levels": "返回关卡列表",
+    "rewards": "奖励",
+    "block_description": "探索并掌握全新益智挑战",
+    "copied": "已复制！",
+    "copy_link": "复制链接",
+    "level_subtitle": "{game_name} {level} {level_number} 终极攻略 - {description}，助你轻松掌握 GameName 的益智冒险。"
+  },
+  "download": {
+    "meta": {
+      "title": "下载 GameName - 官方彩色拼图游戏 App",
+      "description": "下载 GameName 官方彩色拼图游戏 App，支持 iOS 与 Android。体验家具造型方块与火柴人图案的策略益智玩法！"
+    },
+    "hero": {
+      "title": "下载 GameName",
+      "description": "终极益智挑战！拖拽家具造型方块，匹配颜色与火柴人图案，考验你的策略思维。在有限空间内精心规划，挑战越来越复杂的关卡。",
+      "video_not_supported": "您的浏览器不支持视频标签。"
+    },
+    "features": {
+      "title": "游戏特色",
+      "subtitle": "沉浸于 GameName 的策略世界，体验家具方块与火柴人图案带来的独特解谜乐趣。",
+      "cards": {
+        "cooking": {
+          "title": "策略配色挑战",
+          "description": "数百关卡难度递增，从简单配色到复杂策略挑战，尽享家具方块解谜乐趣。"
+        },
+        "restaurants": {
+          "title": "多样游戏模式",
+          "description": "体验经典、限时挑战、特别活动等多种解谜模式。"
+        },
+        "relaxing": {
+          "title": "益智脑力锻炼",
+          "description": "在有限空间中，策略思考与精心规划，锻炼大脑，享受上瘾的益智体验。"
+        },
+        "characters": {
+          "title": "沉浸式体验",
+          "description": "流畅动画、悦耳音效与奖励反馈，让每一次解谜都充满成就感。"
+        },
+        "atmosphere": {
+          "title": "精美视觉",
+          "description": "色彩鲜明、画面流畅、界面直观，让每次解谜都赏心悦目。"
+        },
+        "mobile": {
+          "title": "随时随地畅玩",
+          "description": "支持移动设备，随时随地开启 GameName 益智之旅。"
+        }
+      }
+    },
+    "download_section": {
+      "title": "立即下载",
+      "subtitle": "支持 iOS 与 Android 设备"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "兼容所有 Android 设备",
+        "feature2": "定期更新新关卡",
+        "feature3": "云端存档，跨设备无缝进度",
+        "requirements": "需要 Android 6.0 或更高版本",
+        "button": "下载 Android 版"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "专为 iPhone 与 iPad 设计",
+        "feature2": "优化最新 iOS 功能",
+        "feature3": "iCloud 同步，跨设备畅玩",
+        "requirements": "需要 iOS 12.0 或更高版本",
+        "button": "下载 iOS 版"
+      }
+    },
+    "stats": {
+      "downloads": "下载量",
+      "countries": "国家/地区",
+      "rating": "用户评分"
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "关于 GameName 的疑问？这里有答案。",
+      "questions": {
+        "q1": {
+          "question": "如何开始游戏？",
+          "answer": "下载 GameName 后，从第 1 关开始学习基础玩法。拖拽家具造型方块，匹配颜色与火柴人图案，在有限空间内精心规划，逐步挑战更高难度的关卡！"
+        },
+        "q2": {
+          "question": "游戏是免费的吗？",
+          "answer": "是的，GameName 可免费下载和游玩。游戏内有可选内购，但核心解谜体验完全免费。"
+        },
+        "q3": {
+          "question": "如何解锁新关卡？",
+          "answer": "随着游戏进度推进会自动解锁新关卡。完成解谜、获得星星、挑战任务即可发现更多精彩关卡。"
+        },
+        "q4": {
+          "question": "遇到问题怎么办？",
+          "answer": "如遇到任何游戏问题，请访问我们的支持页面或通过 App 联系我们。我们的团队会协助您顺利体验解谜乐趣。"
+        }
+      }
+    }
+  }
+}

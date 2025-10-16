@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "GameName 攻略指南 - 全關卡通關教學",
+    "description": "GameName 策略益智遊戲完整通關教學與攻略，包含家具造型方塊與火柴人圖案解謎技巧",
+    "keywords": "GameName, 彩色方塊, 策略益智遊戲, 家具方塊, 火柴人圖案, 遊戲攻略, 關卡指南, 影片教學, 策略技巧, 遊戲下載"
+  },
+  "user": {
+    "sign_in": "登入",
+    "sign_out": "登出",
+    "credits": "積分",
+    "api_keys": "API 金鑰",
+    "my_orders": "我的訂單",
+    "user_center": "用戶中心",
+    "admin_system": "管理系統",
+    "my_invites": "我的邀請"
+  },
+  "sign_modal": {
+    "sign_in_title": "登入",
+    "sign_in_description": "登入您的帳號",
+    "sign_up_title": "註冊",
+    "sign_up_description": "建立新帳號",
+    "email_title": "電子郵件",
+    "email_placeholder": "請輸入您的電子郵件",
+    "password_title": "密碼",
+    "password_placeholder": "請輸入您的密碼",
+    "forgot_password": "忘記密碼？",
+    "or": "或",
+    "continue": "繼續",
+    "no_account": "還沒有帳號？",
+    "email_sign_in": "使用電子郵件登入",
+    "google_sign_in": "使用 Google 登入",
+    "github_sign_in": "使用 GitHub 登入",
+    "close_title": "關閉",
+    "cancel_title": "取消"
+  },
+  "my_orders": {
+    "title": "我的訂單",
+    "description": "使用 GameName 支付的訂單。",
+    "no_orders": "查無訂單",
+    "tip": "",
+    "activate_order": "啟用訂單",
+    "actived": "已啟用",
+    "join_discord": "加入 Discord",
+    "read_docs": "閱讀說明文件",
+    "table": {
+      "order_no": "訂單編號",
+      "email": "電子郵件",
+      "product_name": "商品名稱",
+      "amount": "金額",
+      "paid_at": "付款時間",
+      "github_username": "GitHub 用戶名",
+      "status": "狀態"
+    }
+  },
+  "my_credits": {
+    "title": "我的積分",
+    "left_tip": "剩餘積分：{left_credits}",
+    "no_credits": "尚無積分紀錄",
+    "recharge": "儲值",
+    "table": {
+      "trans_no": "交易編號",
+      "trans_type": "交易類型",
+      "credits": "積分",
+      "updated_at": "更新時間",
+      "status": "狀態"
+    }
+  },
+  "api_keys": {
+    "title": "API 金鑰",
+    "tip": "請妥善保管您的 API 金鑰以避免洩漏",
+    "no_api_keys": "尚無 API 金鑰",
+    "create_api_key": "建立 API 金鑰",
+    "table": {
+      "name": "名稱",
+      "key": "金鑰",
+      "created_at": "建立時間"
+    },
+    "form": {
+      "name": "名稱",
+      "name_placeholder": "API 金鑰名稱",
+      "submit": "送出"
+    }
+  },
+  "blog": {
+    "title": "部落格",
+    "description": "GameName 策略益智遊戲最新消息、資源與更新",
+    "read_more_text": "閱讀更多"
+  },
+  "my_invites": {
+    "title": "我的邀請",
+    "description": "查看您的邀請紀錄",
+    "no_invites": "查無邀請紀錄",
+    "my_invite_link": "我的邀請連結",
+    "edit_invite_link": "編輯邀請連結",
+    "copy_invite_link": "複製邀請連結",
+    "invite_code": "邀請碼",
+    "invite_tip": "邀請 1 位朋友購買，獎勵 $50。",
+    "invite_balance": "邀請獎勵餘額",
+    "total_invite_count": "總邀請人數",
+    "total_paid_count": "總付費人數",
+    "total_award_amount": "總獎勵金額",
+    "update_invite_code": "設定邀請碼",
+    "update_invite_code_tip": "輸入您的自訂邀請碼",
+    "update_invite_button": "儲存",
+    "no_orders": "購買後才能邀請他人",
+    "no_affiliates": "您目前無法邀請他人，請聯絡我們申請權限。",
+    "table": {
+      "invite_time": "邀請時間",
+      "invite_user": "被邀請用戶",
+      "status": "狀態",
+      "reward_percent": "獎勵百分比",
+      "reward_amount": "獎勵金額",
+      "pending": "待處理",
+      "completed": "已完成"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "遊戲攻略",
+    "title": "遊戲關卡",
+    "all_levels": "全部關卡",
+    "level": "關卡",
+    "level_number": "關卡編號",
+    "difficulty": "難度",
+    "easy": "簡單",
+    "medium": "中等",
+    "hard": "困難",
+    "continue_level": "繼續",
+    "no_levels": "此分組暫無關卡",
+    "objectives": "目標",
+    "tips": "提示",
+    "game_name": "GameName",
+    "time_limit": "時間限制",
+    "step_guide": "GameName 通關教學 - 步驟解謎指引",
+    "level_info": "關卡資訊",
+    "video_not_available": "暫無影片",
+    "share_guide": "分享本攻略：",
+    "previous_level": "上一關",
+    "next_level": "下一關",
+    "level_not_found": "查無此關卡",
+    "back_to_levels": "返回關卡列表",
+    "rewards": "獎勵",
+    "block_description": "探索並精通全新解謎挑戰",
+    "copied": "已複製！",
+    "copy_link": "複製連結",
+    "level_subtitle": "{game_name} {level} {level_number} 終極攻略 - {description}，助你征服 GameName 解謎冒險。"
+  },
+  "download": {
+    "meta": {
+      "title": "下載 GameName - 官方彩色方塊益智遊戲 App",
+      "description": "下載 GameName 官方彩色方塊益智遊戲 App，支援 iOS 與 Android。將家具造型方塊與火柴人圖案配對，體驗上癮的策略解謎樂趣！"
+    },
+    "hero": {
+      "title": "下載 GameName",
+      "description": "終極解謎挑戰！拖曳家具造型方塊，配對顏色與火柴人圖案，考驗你的策略思維。有限空間內精心規劃，逐步突破更高難度關卡。",
+      "video_not_supported": "您的瀏覽器不支援影片標籤。"
+    },
+    "features": {
+      "title": "遊戲特色",
+      "subtitle": "進入 GameName 策略世界，體驗家具方塊與火柴人圖案帶來的獨特解謎樂趣。",
+      "cards": {
+        "cooking": {
+          "title": "策略配色挑戰",
+          "description": "探索數百個難度遞增的關卡，從簡單配色到複雜策略解謎，盡享家具造型方塊樂趣。"
+        },
+        "restaurants": {
+          "title": "多種遊戲模式",
+          "description": "享受經典、限時挑戰與特殊活動等多種解謎模式。"
+        },
+        "relaxing": {
+          "title": "腦力激盪玩法",
+          "description": "在有限空間中動腦規劃，策略思考，體驗令人上癮的解謎挑戰。"
+        },
+        "characters": {
+          "title": "沉浸式體驗",
+          "description": "每次解謎都能享受流暢動畫、悅耳音效與豐富回饋。"
+        },
+        "atmosphere": {
+          "title": "精美視覺",
+          "description": "鮮明色彩、流暢畫面與直覺介面，讓每次解謎都賞心悅目。"
+        },
+        "mobile": {
+          "title": "隨時隨地暢玩",
+          "description": "手機版 GameName，隨時隨地快速解謎，最佳休閒選擇。"
+        }
+      }
+    },
+    "download_section": {
+      "title": "立即下載",
+      "subtitle": "支援 iOS 與 Android 裝置"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "全面優化所有 Android 裝置",
+        "feature2": "定期更新新關卡",
+        "feature3": "雲端存檔，跨裝置無縫接續進度",
+        "requirements": "需 Android 6.0 或以上版本",
+        "button": "下載 Android 版"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "專為 iPhone 與 iPad 設計",
+        "feature2": "最佳化最新 iOS 功能",
+        "feature3": "iCloud 同步，跨裝置無縫遊玩",
+        "requirements": "需 iOS 12.0 或以上版本",
+        "button": "下載 iOS 版"
+      }
+    },
+    "stats": {
+      "downloads": "下載次數",
+      "countries": "國家地區",
+      "rating": "用戶評分"
+    },
+    "faq": {
+      "title": "常見問題",
+      "subtitle": "有關 GameName 的疑問？這裡有解答。",
+      "questions": {
+        "q1": {
+          "question": "如何開始遊玩？",
+          "answer": "下載 GameName 後，從第 1 關開始學習基本玩法。拖曳家具造型方塊，配對顏色與火柴人圖案，在有限空間中謹慎規劃，逐步挑戰更高難度的謎題！"
+        },
+        "q2": {
+          "question": "遊戲是免費的嗎？",
+          "answer": "是的，GameName 可免費下載與遊玩。遊戲內有選購項目，但不花錢也能享受完整解謎體驗。"
+        },
+        "q3": {
+          "question": "如何解鎖新關卡？",
+          "answer": "隨著遊戲進度推進會自動解鎖新關卡。完成謎題、獲得星星並挑戰各種任務，發掘更多精彩關卡。"
+        },
+        "q4": {
+          "question": "遇到問題怎麼辦？",
+          "answer": "如遇遊戲問題，請前往支援區或透過 App 聯絡我們。團隊將協助您順利體驗解謎樂趣。"
+        }
+      }
+    }
+  }
+}

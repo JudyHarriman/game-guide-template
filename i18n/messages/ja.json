@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "GameNameガイド - 全レベル攻略",
+    "description": "家具型ブロックとスティックフィギュアパターンを使ったGameName戦略パズルゲームの完全攻略と戦略",
+    "keywords": "GameName, カラーパズル, 戦略パズルゲーム, 家具ブロック, スティックフィギュアパターン, ゲーム攻略, レベルガイド, ビデオチュートリアル, 戦略ヒント, ゲームダウンロード"
+  },
+  "user": {
+    "sign_in": "サインイン",
+    "sign_out": "サインアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "注文履歴",
+    "user_center": "ユーザーセンター",
+    "admin_system": "管理システム",
+    "my_invites": "招待履歴"
+  },
+  "sign_modal": {
+    "sign_in_title": "サインイン",
+    "sign_in_description": "アカウントにサインイン",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "アカウントを作成",
+    "email_title": "メールアドレス",
+    "email_placeholder": "ここにメールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "ここにパスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続行",
+    "no_account": "アカウントをお持ちでないですか？",
+    "email_sign_in": "メールでサインイン",
+    "google_sign_in": "Googleでサインイン",
+    "github_sign_in": "GitHubでサインイン",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル"
+  },
+  "my_orders": {
+    "title": "注文履歴",
+    "description": "GameNameで支払った注文。",
+    "no_orders": "注文が見つかりません",
+    "tip": "",
+    "activate_order": "注文を有効化",
+    "actived": "有効化済み",
+    "join_discord": "Discordに参加",
+    "read_docs": "ドキュメントを読む",
+    "table": {
+      "order_no": "注文番号",
+      "email": "メールアドレス",
+      "product_name": "商品名",
+      "amount": "金額",
+      "paid_at": "支払日",
+      "github_username": "GitHubユーザー名",
+      "status": "ステータス"
+    }
+  },
+  "my_credits": {
+    "title": "クレジット履歴",
+    "left_tip": "残りクレジット: {left_credits}",
+    "no_credits": "クレジット履歴がありません",
+    "recharge": "チャージ",
+    "table": {
+      "trans_no": "取引番号",
+      "trans_type": "取引タイプ",
+      "credits": "クレジット",
+      "updated_at": "更新日",
+      "status": "ステータス"
+    }
+  },
+  "api_keys": {
+    "title": "APIキー",
+    "tip": "APIキーの漏洩を防ぐため安全に保管してください",
+    "no_api_keys": "APIキーがありません",
+    "create_api_key": "APIキーを作成",
+    "table": {
+      "name": "名前",
+      "key": "キー",
+      "created_at": "作成日"
+    },
+    "form": {
+      "name": "名前",
+      "name_placeholder": "APIキー名",
+      "submit": "送信"
+    }
+  },
+  "blog": {
+    "title": "ブログ",
+    "description": "GameName戦略パズルゲームのニュース、リソース、アップデート",
+    "read_more_text": "続きを読む"
+  },
+  "my_invites": {
+    "title": "招待履歴",
+    "description": "あなたの招待記録を表示",
+    "no_invites": "招待記録がありません",
+    "my_invite_link": "自分の招待リンク",
+    "edit_invite_link": "招待リンクを編集",
+    "copy_invite_link": "招待リンクをコピー",
+    "invite_code": "招待コード",
+    "invite_tip": "友達1人を招待して購入すると$50報酬。",
+    "invite_balance": "招待報酬残高",
+    "total_invite_count": "招待合計数",
+    "total_paid_count": "支払済み合計数",
+    "total_award_amount": "報酬合計金額",
+    "update_invite_code": "招待コードを設定",
+    "update_invite_code_tip": "カスタム招待コードを入力",
+    "update_invite_button": "保存",
+    "no_orders": "購入前に他人を招待できません",
+    "no_affiliates": "他人を招待する権限がありません。権限申請はお問い合わせください。",
+    "table": {
+      "invite_time": "招待日時",
+      "invite_user": "招待ユーザー",
+      "status": "ステータス",
+      "reward_percent": "報酬率",
+      "reward_amount": "報酬額",
+      "pending": "保留中",
+      "completed": "完了"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "ゲーム攻略",
+    "title": "ゲームレベル",
+    "all_levels": "全レベル",
+    "level": "レベル",
+    "level_number": "レベル番号",
+    "difficulty": "難易度",
+    "easy": "簡単",
+    "medium": "普通",
+    "hard": "難しい",
+    "continue_level": "続き",
+    "no_levels": "このグループに利用可能なレベルはありません",
+    "objectives": "目標",
+    "tips": "ヒント",
+    "game_name": "GameName",
+    "time_limit": "制限時間",
+    "step_guide": "GameName攻略 - ステップバイステップのパズル解法ガイド",
+    "level_info": "レベル情報",
+    "video_not_available": "ビデオは利用できません",
+    "share_guide": "このガイドを共有：",
+    "previous_level": "前のレベル",
+    "next_level": "次のレベル",
+    "level_not_found": "レベルが見つかりません",
+    "back_to_levels": "レベル一覧に戻る",
+    "rewards": "報酬",
+    "block_description": "新しいパズルチャレンジを探求し、マスターしよう",
+    "copied": "コピーしました！",
+    "copy_link": "リンクをコピー",
+    "level_subtitle": "{game_name} {level} {level_number} - {description} の究極ガイド。GameNameのパズルアドベンチャーを極めよう。"
+  },
+  "download": {
+    "meta": {
+      "title": "GameNameをダウンロード - 公式カラーパズルゲームアプリ",
+      "description": "iOSとAndroid向け公式GameNameカラーパズルゲームアプリをダウンロード。家具型ブロックとスティックフィギュアパターンを組み合わせる中毒性の高い戦略パズルゲーム！"
+    },
+    "hero": {
+      "title": "GameNameをダウンロード",
+      "description": "究極のパズルチャレンジ！家具型ブロックをドラッグ＆ドロップして、対応するスティックフィギュアパターンと色を合わせ、戦略的思考を試そう。限られたスペースで慎重に計画し、どんどん難しくなるレベルに挑戦！",
+      "video_not_supported": "お使いのブラウザはvideoタグをサポートしていません。"
+    },
+    "features": {
+      "title": "ゲームの特徴",
+      "subtitle": "GameNameの戦略的な世界に飛び込み、家具型ブロックとスティックフィギュアパターンによるユニークなパズル体験を楽しもう。",
+      "cards": {
+        "cooking": {
+          "title": "戦略的カラーマッチング",
+          "description": "シンプルなカラーマッチングから家具型ブロックを使った複雑な戦略チャレンジまで、難易度が上がる数百のレベルを体験。"
+        },
+        "restaurants": {
+          "title": "多彩なゲームモード",
+          "description": "クラシック、タイムチャレンジ、特別イベントレベルなど、さまざまなパズルモードを楽しもう。"
+        },
+        "relaxing": {
+          "title": "頭脳を刺激するゲームプレイ",
+          "description": "限られたスペースで戦略的思考と慎重な計画を駆使し、脳を鍛える中毒性の高いパズルゲーム。"
+        },
+        "characters": {
+          "title": "魅力的な体験",
+          "description": "スムーズなアニメーション、心地よい効果音、パズルを解くたびに得られる達成感を楽しもう。"
+        },
+        "atmosphere": {
+          "title": "美しいビジュアル",
+          "description": "鮮やかな色彩、滑らかなグラフィック、直感的なインターフェースで、すべてのパズルセッションが楽しくなる。"
+        },
+        "mobile": {
+          "title": "どこでもプレイ",
+          "description": "GameNameはモバイルデバイスで楽しめ、いつでもどこでも手軽にパズルをプレイ可能。"
+        }
+      }
+    },
+    "download_section": {
+      "title": "今すぐダウンロード",
+      "subtitle": "iOSとAndroidデバイスで利用可能"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "すべてのAndroidデバイスに最適化",
+        "feature2": "新しいレベルの定期アップデート",
+        "feature3": "クラウドセーブで複数デバイス間の進行を維持",
+        "requirements": "Android 6.0以降が必要",
+        "button": "Android版をダウンロード"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "iPhoneとiPadに対応",
+        "feature2": "最新のiOS機能に最適化",
+        "feature3": "iCloud同期でシームレスなゲームプレイ",
+        "requirements": "iOS 12.0以降が必要",
+        "button": "iOS版をダウンロード"
+      }
+    },
+    "stats": {
+      "downloads": "ダウンロード数",
+      "countries": "国",
+      "rating": "ユーザー評価"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "subtitle": "GameNameに関する質問はこちらをご覧ください。",
+      "questions": {
+        "q1": {
+          "question": "どうやってプレイを始めますか？",
+          "answer": "GameNameをダウンロードしたら、まずレベル1から基本操作を学びましょう。家具型ブロックをドラッグ＆ドロップしてスティックフィギュアパターンと色を合わせ、限られたスペースで慎重に手順を計画し、どんどん難しくなるパズルに挑戦してください！"
+        },
+        "q2": {
+          "question": "ゲームは無料ですか？",
+          "answer": "はい、GameNameは無料でダウンロード・プレイできます。アプリ内課金もありますが、基本的なパズル体験は無料で楽しめます。"
+        },
+        "q3": {
+          "question": "新しいレベルはどうやって解放されますか？",
+          "answer": "ゲームを進めることで新しいレベルが解放されます。パズルをクリアし、スターを獲得し、チャレンジを達成してさらに多くのレベルを発見しましょう。"
+        },
+        "q4": {
+          "question": "問題が発生した場合は？",
+          "answer": "ゲームに問題が発生した場合は、サポートセクションをご覧いただくか、アプリ内からお問い合わせください。私たちのチームがスムーズなパズル体験をサポートします。"
+        }
+      }
+    }
+  }
+}

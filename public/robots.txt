@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /*?*q=
+Disallow: /privacy-policy
+Disallow: /terms-of-service
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+
+Sitemap: https://gamename.org/sitemap.xml
+

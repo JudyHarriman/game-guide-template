@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "Guide GameName - Solutions de tous les niveaux",
+    "description": "Solutions complètes et stratégies pour le jeu de puzzle stratégique GameName avec des blocs en forme de meubles et des motifs de bonhommes allumettes",
+    "keywords": "GameName, Puzzle de Couleurs, Jeu de Puzzle Stratégique, Blocs de Meubles, Motifs Bonhomme Allumette, Solution de Jeu, Guide de Niveau, Tutoriel Vidéo, Astuces de Stratégie, Téléchargement de Jeu"
+  },
+  "user": {
+    "sign_in": "Se connecter",
+    "sign_out": "Se déconnecter",
+    "credits": "Crédits",
+    "api_keys": "Clés API",
+    "my_orders": "Mes commandes",
+    "user_center": "Centre utilisateur",
+    "admin_system": "Système d'administration",
+    "my_invites": "Mes invitations"
+  },
+  "sign_modal": {
+    "sign_in_title": "Connexion",
+    "sign_in_description": "Connectez-vous à votre compte",
+    "sign_up_title": "Inscription",
+    "sign_up_description": "Créer un compte",
+    "email_title": "E-mail",
+    "email_placeholder": "Entrez votre e-mail ici",
+    "password_title": "Mot de passe",
+    "password_placeholder": "Entrez votre mot de passe ici",
+    "forgot_password": "Mot de passe oublié ?",
+    "or": "Ou",
+    "continue": "Continuer",
+    "no_account": "Vous n'avez pas de compte ?",
+    "email_sign_in": "Se connecter avec l'e-mail",
+    "google_sign_in": "Se connecter avec Google",
+    "github_sign_in": "Se connecter avec GitHub",
+    "close_title": "Fermer",
+    "cancel_title": "Annuler"
+  },
+  "my_orders": {
+    "title": "Mes commandes",
+    "description": "commandes payées avec GameName.",
+    "no_orders": "Aucune commande trouvée",
+    "tip": "",
+    "activate_order": "Activer la commande",
+    "actived": "Activée",
+    "join_discord": "Rejoindre Discord",
+    "read_docs": "Lire la documentation",
+    "table": {
+      "order_no": "N° de commande",
+      "email": "E-mail",
+      "product_name": "Nom du produit",
+      "amount": "Montant",
+      "paid_at": "Payé le",
+      "github_username": "Nom d'utilisateur GitHub",
+      "status": "Statut"
+    }
+  },
+  "my_credits": {
+    "title": "Mes crédits",
+    "left_tip": "crédits restants : {left_credits}",
+    "no_credits": "Aucun enregistrement de crédits",
+    "recharge": "Recharger",
+    "table": {
+      "trans_no": "N° de transaction",
+      "trans_type": "Type de transaction",
+      "credits": "Crédits",
+      "updated_at": "Mis à jour le",
+      "status": "Statut"
+    }
+  },
+  "api_keys": {
+    "title": "Clés API",
+    "tip": "Veuillez garder votre clé API en sécurité pour éviter les fuites",
+    "no_api_keys": "Aucune clé API",
+    "create_api_key": "Créer une clé API",
+    "table": {
+      "name": "Nom",
+      "key": "Clé",
+      "created_at": "Créé le"
+    },
+    "form": {
+      "name": "Nom",
+      "name_placeholder": "Nom de la clé API",
+      "submit": "Soumettre"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Actualités, ressources et mises à jour sur le jeu de puzzle stratégique GameName",
+    "read_more_text": "Lire la suite"
+  },
+  "my_invites": {
+    "title": "Mes invitations",
+    "description": "Voir vos enregistrements d'invitation",
+    "no_invites": "Aucun enregistrement d'invitation trouvé",
+    "my_invite_link": "Mon lien d'invitation",
+    "edit_invite_link": "Modifier le lien d'invitation",
+    "copy_invite_link": "Copier le lien d'invitation",
+    "invite_code": "Code d'invitation",
+    "invite_tip": "Invitez 1 ami à acheter, récompense de 50 $.",
+    "invite_balance": "Solde des récompenses d'invitation",
+    "total_invite_count": "Nombre total d'invitations",
+    "total_paid_count": "Nombre total d'achats",
+    "total_award_amount": "Montant total des récompenses",
+    "update_invite_code": "Définir le code d'invitation",
+    "update_invite_code_tip": "Entrez votre code d'invitation personnalisé",
+    "update_invite_button": "Enregistrer",
+    "no_orders": "Vous ne pouvez pas inviter d'autres personnes avant d'avoir acheté",
+    "no_affiliates": "Vous n'êtes pas autorisé à inviter d'autres personnes, veuillez nous contacter pour demander l'autorisation.",
+    "table": {
+      "invite_time": "Heure d'invitation",
+      "invite_user": "Utilisateur invité",
+      "status": "Statut",
+      "reward_percent": "Pourcentage de récompense",
+      "reward_amount": "Montant de la récompense",
+      "pending": "En attente",
+      "completed": "Terminé"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Solution du jeu",
+    "title": "Niveaux du jeu",
+    "all_levels": "Tous les niveaux",
+    "level": "Niveau",
+    "level_number": "Numéro du niveau",
+    "difficulty": "Difficulté",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "continue_level": "Continuer",
+    "no_levels": "Aucun niveau disponible dans ce groupe",
+    "objectives": "Objectifs",
+    "tips": "Astuces",
+    "game_name": "GameName",
+    "time_limit": "Limite de temps",
+    "step_guide": "Solution GameName - Guide de résolution étape par étape",
+    "level_info": "Infos du niveau",
+    "video_not_available": "Vidéo non disponible",
+    "share_guide": "Partager ce guide :",
+    "previous_level": "Niveau précédent",
+    "next_level": "Niveau suivant",
+    "level_not_found": "Niveau non trouvé",
+    "back_to_levels": "Retour aux niveaux",
+    "rewards": "Récompenses",
+    "block_description": "Explorez et maîtrisez de nouveaux défis de puzzle",
+    "copied": "Copié !",
+    "copy_link": "Copier le lien",
+    "level_subtitle": "Le guide ultime pour {game_name} {level} {level_number} - {description}, aidant les joueurs à maîtriser l'aventure de puzzle de GameName."
+  },
+  "download": {
+    "meta": {
+      "title": "Télécharger GameName - Application officielle de puzzle de couleurs",
+      "description": "Téléchargez l'application officielle GameName de puzzle de couleurs pour iOS et Android. Associez des blocs en forme de meubles avec des motifs de bonhommes allumettes dans ce jeu de puzzle stratégique addictif !"
+    },
+    "hero": {
+      "title": "Télécharger GameName",
+      "description": "Le défi ultime de puzzle ! Testez votre réflexion stratégique en faisant glisser et déposer des blocs en forme de meubles pour associer les couleurs aux motifs de bonhommes allumettes correspondants. Planifiez soigneusement dans un espace limité à travers des niveaux de plus en plus complexes.",
+      "video_not_supported": "Votre navigateur ne prend pas en charge la balise vidéo."
+    },
+    "features": {
+      "title": "Fonctionnalités du jeu",
+      "subtitle": "Plongez dans l'univers stratégique de GameName et profitez d'une expérience de résolution de puzzle unique avec des blocs en forme de meubles et des motifs de bonhommes allumettes.",
+      "cards": {
+        "cooking": {
+          "title": "Association stratégique des couleurs",
+          "description": "Explorez des centaines de niveaux avec une difficulté croissante, de l'association simple de couleurs à des défis stratégiques complexes avec des blocs en forme de meubles."
+        },
+        "restaurants": {
+          "title": "Modes de jeu multiples",
+          "description": "Profitez de différents modes de puzzle, y compris classique, défi chronométré et niveaux d'événements spéciaux."
+        },
+        "relaxing": {
+          "title": "Jouabilité stimulante pour l'esprit",
+          "description": "Exercez votre cerveau avec une réflexion stratégique et une planification minutieuse dans ce jeu de puzzle addictif avec des défis d'espace limité."
+        },
+        "characters": {
+          "title": "Expérience immersive",
+          "description": "Profitez d'animations fluides, d'effets sonores satisfaisants et de retours gratifiants à chaque puzzle résolu."
+        },
+        "atmosphere": {
+          "title": "Visuels magnifiques",
+          "description": "Des couleurs vives, des graphismes fluides et une interface intuitive rendent chaque session de puzzle agréable."
+        },
+        "mobile": {
+          "title": "Jouez partout",
+          "description": "Profitez de GameName sur votre appareil mobile, parfait pour des sessions de puzzle rapides à tout moment, n'importe où."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Télécharger maintenant",
+      "subtitle": "Disponible pour les appareils iOS et Android"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Optimisé pour tous les appareils Android",
+        "feature2": "Mises à jour régulières avec de nouveaux niveaux",
+        "feature3": "Sauvegarde cloud pour continuer votre progression sur tous vos appareils",
+        "requirements": "Nécessite Android 6.0 ou version ultérieure",
+        "button": "Télécharger pour Android"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Conçu pour iPhone et iPad",
+        "feature2": "Optimisé pour les dernières fonctionnalités iOS",
+        "feature3": "Synchronisation iCloud pour une expérience de jeu fluide sur tous vos appareils",
+        "requirements": "Nécessite iOS 12.0 ou version ultérieure",
+        "button": "Télécharger pour iOS"
+      }
+    },
+    "stats": {
+      "downloads": "Téléchargements",
+      "countries": "Pays",
+      "rating": "Note des utilisateurs"
+    },
+    "faq": {
+      "title": "Foire aux questions",
+      "subtitle": "Des questions sur GameName ? Trouvez les réponses ci-dessous.",
+      "questions": {
+        "q1": {
+          "question": "Comment commencer à jouer ?",
+          "answer": "Après avoir téléchargé GameName, commencez par le niveau 1 pour apprendre les bases. Faites glisser et déposez des blocs en forme de meubles pour associer les couleurs aux motifs de bonhommes allumettes, planifiez vos mouvements avec soin dans un espace limité et progressez à travers des puzzles de plus en plus difficiles !"
+        },
+        "q2": {
+          "question": "Le jeu est-il gratuit ?",
+          "answer": "Oui, GameName est gratuit à télécharger et à jouer. Des achats intégrés optionnels sont disponibles, mais vous pouvez profiter de l'expérience principale du puzzle sans dépenser d'argent."
+        },
+        "q3": {
+          "question": "Comment débloquer de nouveaux niveaux ?",
+          "answer": "De nouveaux niveaux se débloquent au fur et à mesure de votre progression dans le jeu. Terminez des puzzles, gagnez des étoiles et relevez des défis pour découvrir des niveaux encore plus passionnants."
+        },
+        "q4": {
+          "question": "Que faire si je rencontre des problèmes ?",
+          "answer": "Si vous rencontrez des problèmes avec le jeu, veuillez consulter notre section d'assistance ou nous contacter via l'application. Notre équipe est toujours prête à vous aider pour garantir une expérience de jeu fluide et agréable."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "GameName Guide - All Level Walkthroughs ",
+    "description": "Complete walkthroughs and strategies for GameName strategic puzzle game with furniture-shaped blocks and stick figure patterns",
+    "keywords": "GameName, Color Puzzle, Strategic Puzzle Game, Furniture Blocks, Stick Figure Patterns, Game Walkthrough, Level Guide, Video Tutorial, Strategy Tips, Game Download"
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System",
+    "my_invites": "My Invites"
+  },
+  "sign_modal": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Sign in to your account",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Create an account",
+    "email_title": "Email",
+    "email_placeholder": "Input your email here",
+    "password_title": "Password",
+    "password_placeholder": "Input your password here",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in": "Sign in with Google",
+    "github_sign_in": "Sign in with GitHub",
+    "close_title": "Close",
+    "cancel_title": "Cancel"
+  },
+  "my_orders": {
+    "title": "My Orders",
+    "description": "orders paid with GameName.",
+    "no_orders": "No orders found",
+    "tip": "",
+    "activate_order": "Activate Order",
+    "actived": "Activated",
+    "join_discord": "Join Discord",
+    "read_docs": "Read Docs",
+    "table": {
+      "order_no": "Order No",
+      "email": "Email",
+      "product_name": "Product Name",
+      "amount": "Amount",
+      "paid_at": "Paid At",
+      "github_username": "GitHub Username",
+      "status": "Status"
+    }
+  },
+  "my_credits": {
+    "title": "My Credits",
+    "left_tip": "left credits: {left_credits}",
+    "no_credits": "No credits records",
+    "recharge": "Recharge",
+    "table": {
+      "trans_no": "Trans No",
+      "trans_type": "Trans Type",
+      "credits": "Credits",
+      "updated_at": "Updated At",
+      "status": "Status"
+    }
+  },
+  "api_keys": {
+    "title": "API Keys",
+    "tip": "Please keep your apikey safe to avoid leaks",
+    "no_api_keys": "No API Keys",
+    "create_api_key": "Create API Key",
+    "table": {
+      "name": "Name",
+      "key": "Key",
+      "created_at": "Created At"
+    },
+    "form": {
+      "name": "Name",
+      "name_placeholder": "API Key Name",
+      "submit": "Submit"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "News, resources, and updates about GameName strategic puzzle game",
+    "read_more_text": "Read More"
+  },
+  "my_invites": {
+    "title": "My Invites",
+    "description": "View your invite records",
+    "no_invites": "No invite records found",
+    "my_invite_link": "My Invite Link",
+    "edit_invite_link": "Edit Invite Link",
+    "copy_invite_link": "Copy Invite Link",
+    "invite_code": "Invite Code",
+    "invite_tip": "Invite 1 friend to buy, reward $50.",
+    "invite_balance": "Invite Reward Balance",
+    "total_invite_count": "Total Invite Count",
+    "total_paid_count": "Total Paid Count",
+    "total_award_amount": "Total Award Amount",
+    "update_invite_code": "Set Invite Code",
+    "update_invite_code_tip": "Input your custom invite code",
+    "update_invite_button": "Save",
+    "no_orders": "You can't invite others before you bought",
+    "no_affiliates": "You're not allowed to invite others, please contact us to apply for permission.",
+    "table": {
+      "invite_time": "Invite Time",
+      "invite_user": "Invite User",
+      "status": "Status",
+      "reward_percent": "Reward Percent",
+      "reward_amount": "Reward Amount",
+      "pending": "Pending",
+      "completed": "Completed"
+    }
+  },
+  "levels": {
+    "game_walkthrough": "Game Walkthrough",
+    "title": "Game Levels",
+    "all_levels": "All Levels",
+    "level": "Level",
+    "level_number": "Level Number",
+    "difficulty": "Difficulty",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "continue_level": "Continue",
+    "no_levels": "No levels available in this group",
+    "objectives": "Objectives",
+    "tips": "Tips",
+    "game_name": "GameName",
+    "time_limit": "Time Limit",
+    "step_guide": "GameName Walkthrough - Step-by-step puzzle solving guide",
+    "level_info": "Level Info",
+    "video_not_available": "Video not available",
+    "share_guide": "Share This Guide:",
+    "previous_level": "Level",
+    "next_level": "Level",
+    "level_not_found": "Level not found",
+    "back_to_levels": "Back to Levels",
+    "rewards": "Rewards",
+    "block_description": "Explore and master new puzzle challenges",
+    "copied": "Copied!",
+    "copy_link": "Copy link",
+    "level_subtitle": "The ultimate guide for {game_name} {level} {level_number} - {description}, helping players master the puzzle adventure of GameName."
+  },
+  "download": {
+    "meta": {
+      "title": "Download GameName - Official Color Puzzle Game App",
+      "description": "Download the official GameName color puzzle game app for iOS and Android. Match furniture-shaped blocks with stick figure patterns in this addictive strategic puzzle game!"
+    },
+    "hero": {
+      "title": "Download GameName",
+      "description": "The ultimate puzzle challenge! Test your strategic thinking by dragging and dropping furniture-shaped blocks to match colors with corresponding stick figure patterns. Plan carefully in limited space through increasingly complex levels.",
+      "video_not_supported": "Your browser does not support the video tag."
+    },
+          "features": {
+        "title": "Game Features",
+        "subtitle": "Dive into the strategic world of GameName and enjoy a unique puzzle-solving experience with furniture-shaped blocks and stick figure patterns.",
+        "cards": {
+          "cooking": {
+            "title": "Strategic Color Matching",
+            "description": "Explore hundreds of levels with increasing difficulty, from simple color matching to complex strategic challenges with furniture-shaped blocks."
+          },
+          "restaurants": {
+            "title": "Multiple Game Modes",
+            "description": "Enjoy different puzzle modes including classic, time challenge, and special event levels."
+          },
+          "relaxing": {
+            "title": "Mind-Stimulating Gameplay",
+            "description": "Exercise your brain with strategic thinking and careful planning in this addictive puzzle game with limited space challenges."
+          },
+        "characters": {
+          "title": "Engaging Experience",
+          "description": "Enjoy smooth animations, satisfying sound effects, and rewarding feedback as you solve each puzzle."
+        },
+        "atmosphere": {
+          "title": "Beautiful Visuals",
+          "description": "Vibrant colors, smooth graphics, and intuitive interface make every puzzle-solving session enjoyable."
+        },
+        "mobile": {
+          "title": "Play Anywhere",
+          "description": "Enjoy GameName on your mobile device, perfect for quick puzzle sessions anytime, anywhere."
+        }
+      }
+    },
+    "download_section": {
+      "title": "Download Now",
+      "subtitle": "Available for iOS and Android devices"
+    },
+    "platforms": {
+      "android": {
+        "title": "Android",
+        "feature1": "Optimized for all Android devices",
+        "feature2": "Regular updates with new levels",
+        "feature3": "Cloud save to continue your progress across devices",
+        "requirements": "Requires Android 6.0 or later",
+        "button": "Download for Android"
+      },
+      "ios": {
+        "title": "iOS",
+        "feature1": "Designed for iPhone and iPad",
+        "feature2": "Optimized for latest iOS features",
+        "feature3": "iCloud sync for seamless gameplay across devices",
+        "requirements": "Requires iOS 12.0 or later",
+        "button": "Download for iOS"
+      }
+    },
+    "stats": {
+      "downloads": "Downloads",
+      "countries": "Countries",
+      "rating": "User Rating"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Have questions about GameName? Find answers below.",
+      "questions": {
+        "q1": {
+          "question": "How do I start playing?",
+          "answer": "After downloading GameName, start with Level 1 to learn the basic mechanics. Drag and drop furniture-shaped blocks to match colors with stick figure patterns, plan your moves carefully in limited space, and work your way through increasingly challenging puzzles!"
+        },
+        "q2": {
+          "question": "Is the game free?",
+          "answer": "Yes, GameName is free to download and play. There are optional in-app purchases available, but you can enjoy the core puzzle experience without spending money."
+        },
+        "q3": {
+          "question": "How do I unlock new levels?",
+          "answer": "New levels are unlocked as you progress through the game. Complete puzzles, earn stars, and solve challenges to discover more exciting levels."
+        },
+        "q4": {
+          "question": "What if I encounter problems?",
+          "answer": "If you experience any issues with the game, please visit our support section or contact us through the app. Our team is always ready to help ensure your puzzle-solving experience is smooth and enjoyable."
+        }
+      }
+    }
+  }
+}
